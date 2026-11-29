@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28T17:38:41.456848+00:00",
- "total_indexed": 37892,
+ "generated_at": "2026-11-29T17:57:57.371427+00:00",
+ "total_indexed": 37889,
  "indexes": [
   {
    "key": "skill",
@@ -20,7 +20,7 @@
     "Commands & Hooks",
     "Subagents"
    ],
-   "generated_at": "2026-11-28T17:05:26.409288+00:00"
+   "generated_at": "2026-11-29T17:05:13.412487+00:00"
   },
   {
    "key": "eval",
@@ -40,7 +40,7 @@
     "Agent Eval",
     "RAG Eval"
    ],
-   "generated_at": "2026-11-28T17:12:48.279813+00:00"
+   "generated_at": "2026-11-29T17:12:25.902002+00:00"
   },
   {
    "key": "local",
@@ -60,7 +60,7 @@
     "Inference Engines",
     "Runners"
    ],
-   "generated_at": "2026-11-28T17:13:45.116437+00:00"
+   "generated_at": "2026-11-29T17:13:51.408518+00:00"
   },
   {
    "key": "prompt",
@@ -80,7 +80,7 @@
     "System Prompts",
     "Image & Multimodal"
    ],
-   "generated_at": "2026-11-28T17:15:03.018323+00:00"
+   "generated_at": "2026-11-29T17:16:30.807535+00:00"
   },
   {
    "key": "rag",
@@ -100,7 +100,7 @@
     "Reranking",
     "RAG Frameworks"
    ],
-   "generated_at": "2026-11-28T17:23:27.617023+00:00"
+   "generated_at": "2026-11-29T17:27:16.332667+00:00"
   },
   {
    "key": "diffusion",
@@ -109,18 +109,18 @@
    "blurb": "AI image & video generation — diffusion models, ComfyUI nodes, video gen, editing, training.",
    "url": "https://diffusion.kymatalabs.com",
    "accent": "#c77dff",
-   "count": 264,
+   "count": 262,
    "top": {
     "name": "Comfy-Org/ComfyUI",
-    "momentum": 86
+    "momentum": 87
    },
    "categories": [
     "Image Models",
     "Video Generation",
     "ComfyUI & Nodes",
-    "Editing & Control"
+    "Diffusion Frameworks"
    ],
-   "generated_at": "2026-11-28T17:27:47.059918+00:00"
+   "generated_at": "2026-11-29T17:36:05.896308+00:00"
   },
   {
    "key": "voice",
@@ -140,7 +140,7 @@
     "Voice Cloning & Conversion",
     "Toolkits & Frameworks"
    ],
-   "generated_at": "2026-11-27T19:04:39.029421+00:00"
+   "generated_at": "2026-11-28T17:39:50.926797+00:00"
   },
   {
    "key": "dataset",
@@ -151,8 +151,8 @@
    "accent": "#d23a1e",
    "count": 252,
    "top": {
-    "name": "HumanSignal/label-studio",
-    "momentum": 87
+    "name": "xiaoyang111222/cn-math-taxonomy",
+    "momentum": 90
    },
    "categories": [
     "Labeling & Annotation",
@@ -160,7 +160,7 @@
     "Synthetic Data",
     "Augmentation"
    ],
-   "generated_at": "2026-11-27T19:11:01.110614+00:00"
+   "generated_at": "2026-11-28T17:49:21.721641+00:00"
   },
   {
    "key": "finetune",
@@ -180,7 +180,7 @@
     "Fine-Tuning Tools",
     "Training Frameworks"
    ],
-   "generated_at": "2026-11-28T17:29:42.166251+00:00"
+   "generated_at": "2026-11-29T17:44:45.748464+00:00"
   },
   {
    "key": "gateway",
@@ -189,7 +189,7 @@
    "blurb": "LLM gateways, proxies & routers — the routing layer between apps and model providers.",
    "url": "https://gateway.kymatalabs.com",
    "accent": "#2ee6c6",
-   "count": 216,
+   "count": 217,
    "top": {
     "name": "cheaper-inference/OmniRoute",
     "momentum": 87
@@ -200,7 +200,7 @@
     "Self-Hosted Platforms",
     "Observability Gateways"
    ],
-   "generated_at": "2026-11-27T19:26:10.663181+00:00"
+   "generated_at": "2026-11-28T18:11:36.752454+00:00"
   },
   {
    "key": "agent",
@@ -209,7 +209,7 @@
    "blurb": "AI agent frameworks — multi-agent, autonomous agents, orchestration, memory & agent SDKs.",
    "url": "https://agents.kymatalabs.com",
    "accent": "#b07cff",
-   "count": 277,
+   "count": 276,
    "top": {
     "name": "deepseek-ai/deepseek-harness",
     "momentum": 88
@@ -217,10 +217,10 @@
    "categories": [
     "Agent Frameworks",
     "Multi-Agent",
-    "Autonomous Agents",
-    "Memory & State"
+    "Memory & State",
+    "Orchestration"
    ],
-   "generated_at": "2026-11-27T19:31:36.645151+00:00"
+   "generated_at": "2026-11-28T18:17:20.107105+00:00"
   },
   {
    "key": "document",
@@ -229,7 +229,7 @@
    "blurb": "Document-AI tooling — OCR, PDF extraction, document parsing, layout, tables & understanding.",
    "url": "https://document.kymatalabs.com",
    "accent": "#4f46e5",
-   "count": 229,
+   "count": 228,
    "top": {
     "name": "opendatalab/MinerU",
     "momentum": 86
@@ -240,7 +240,7 @@
     "PDF Extraction",
     "VLM & Understanding"
    ],
-   "generated_at": "2026-11-27T19:39:49.395671+00:00"
+   "generated_at": "2026-11-28T18:30:16.325683+00:00"
   },
   {
    "key": "observability",
@@ -260,7 +260,7 @@
     "LLMOps Platforms",
     "Tracing & Spans"
    ],
-   "generated_at": "2026-11-27T20:03:23.957887+00:00"
+   "generated_at": "2026-11-28T18:59:58.718059+00:00"
   },
   {
    "key": "stack",
@@ -281,7 +281,7 @@
     "Vector DB",
     "LLMOps"
    ],
-   "generated_at": "2026-11-27T19:04:05.136266+00:00"
+   "generated_at": "2026-11-28T17:39:51.085171+00:00"
   },
   {
    "key": "model",
@@ -302,7 +302,7 @@
     "Embeddings",
     "Image"
    ],
-   "generated_at": "2026-11-27T19:12:04.561574+00:00"
+   "generated_at": "2026-11-28T17:49:53.573762+00:00"
   },
   {
    "key": "mcp",
@@ -336,8 +336,8 @@
    "count_key": "repo_count",
    "count": 14,
    "top": {
-    "name": "codex",
-    "momentum": 92
+    "name": "crush",
+    "momentum": 100
    },
    "categories": [
     "CLI",
@@ -345,7 +345,7 @@
     "Autonomous",
     "Framework"
    ],
-   "generated_at": "2026-11-27T19:11:48.792203+00:00"
+   "generated_at": "2026-11-28T17:49:40.904995+00:00"
   }
  ]
 }
