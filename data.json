@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T07:02:10.865330+00:00",
- "total_indexed": 38698,
+ "generated_at": "2026-12-03T11:43:27.951099+00:00",
+ "total_indexed": 38620,
  "indexes": [
   {
    "key": "skill",
@@ -17,10 +17,10 @@
    "categories": [
     "Collections",
     "MCP & Tools",
-    "Commands & Hooks",
-    "Subagents"
+    "Subagents",
+    "Commands & Hooks"
    ],
-   "generated_at": "2026-12-02T06:01:26.228722+00:00"
+   "generated_at": "2026-12-03T10:31:29.931967+00:00"
   },
   {
    "key": "eval",
@@ -29,7 +29,7 @@
    "blurb": "LLM & agent evaluation, benchmark, observability and red-teaming tools.",
    "url": "https://eval.kymatalabs.com",
    "accent": "#7fae2c",
-   "count": 282,
+   "count": 283,
    "top": {
     "name": "ifixai-ai/iFixAi",
     "momentum": 87
@@ -40,7 +40,7 @@
     "Agent Eval",
     "RAG Eval"
    ],
-   "generated_at": "2026-12-02T06:11:26.784516+00:00"
+   "generated_at": "2026-12-03T10:43:22.272442+00:00"
   },
   {
    "key": "local",
@@ -49,7 +49,7 @@
    "blurb": "Run LLMs on your own hardware — inference engines, runners, quantization.",
    "url": "https://localllm.kymatalabs.com",
    "accent": "#1f5bff",
-   "count": 242,
+   "count": 241,
    "top": {
     "name": "unslothai/unsloth",
     "momentum": 87
@@ -60,7 +60,7 @@
     "Inference Engines",
     "Runners"
    ],
-   "generated_at": "2026-12-02T06:12:48.944156+00:00"
+   "generated_at": "2026-12-03T10:44:31.714697+00:00"
   },
   {
    "key": "prompt",
@@ -76,11 +76,11 @@
    },
    "categories": [
     "Optimization & Tooling",
-    "Prompt Packs",
     "System Prompts",
+    "Prompt Packs",
     "Image & Multimodal"
    ],
-   "generated_at": "2026-12-02T06:16:14.461669+00:00"
+   "generated_at": "2026-12-03T10:48:34.595127+00:00"
   },
   {
    "key": "rag",
@@ -100,7 +100,7 @@
     "Reranking",
     "RAG Frameworks"
    ],
-   "generated_at": "2026-12-02T06:34:40.325703+00:00"
+   "generated_at": "2026-12-03T11:00:02.997475+00:00"
   },
   {
    "key": "diffusion",
@@ -109,7 +109,7 @@
    "blurb": "AI image & video generation — diffusion models, ComfyUI nodes, video gen, editing, training.",
    "url": "https://diffusion.kymatalabs.com",
    "accent": "#c77dff",
-   "count": 260,
+   "count": 259,
    "top": {
     "name": "Comfy-Org/ComfyUI",
     "momentum": 87
@@ -120,7 +120,7 @@
     "ComfyUI & Nodes",
     "Editing & Control"
    ],
-   "generated_at": "2026-12-02T06:44:31.350853+00:00"
+   "generated_at": "2026-12-03T11:10:31.886542+00:00"
   },
   {
    "key": "voice",
@@ -129,7 +129,7 @@
    "blurb": "Voice & speech AI — text-to-speech, speech recognition, voice cloning, realtime voice agents.",
    "url": "https://voice.kymatalabs.com",
    "accent": "#b6ff2e",
-   "count": 289,
+   "count": 292,
    "top": {
     "name": "debpalash/VoiceStudio",
     "momentum": 87
@@ -140,7 +140,7 @@
     "Voice Cloning & Conversion",
     "Toolkits & Frameworks"
    ],
-   "generated_at": "2026-11-29T17:59:19.315694+00:00"
+   "generated_at": "2026-12-02T07:03:53.233607+00:00"
   },
   {
    "key": "dataset",
@@ -160,7 +160,7 @@
     "Synthetic Data",
     "Augmentation"
    ],
-   "generated_at": "2026-11-29T18:18:51.783275+00:00"
+   "generated_at": "2026-12-02T07:16:48.816656+00:00"
   },
   {
    "key": "finetune",
@@ -180,7 +180,7 @@
     "Fine-Tuning Tools",
     "Training Frameworks"
    ],
-   "generated_at": "2026-12-02T06:50:09.814865+00:00"
+   "generated_at": "2026-12-03T11:26:35.888378+00:00"
   },
   {
    "key": "gateway",
@@ -200,7 +200,7 @@
     "Self-Hosted Platforms",
     "Observability Gateways"
    ],
-   "generated_at": "2026-11-30T23:19:33.895529+00:00"
+   "generated_at": "2026-12-02T07:53:48.264218+00:00"
   },
   {
    "key": "agent",
@@ -209,10 +209,10 @@
    "blurb": "AI agent frameworks — multi-agent, autonomous agents, orchestration, memory & agent SDKs.",
    "url": "https://agents.kymatalabs.com",
    "accent": "#b07cff",
-   "count": 277,
+   "count": 279,
    "top": {
     "name": "deepseek-ai/deepseek-harness",
-    "momentum": 88
+    "momentum": 87
    },
    "categories": [
     "Agent Frameworks",
@@ -220,7 +220,7 @@
     "Memory & State",
     "Orchestration"
    ],
-   "generated_at": "2026-11-30T23:28:12.275379+00:00"
+   "generated_at": "2026-12-02T08:04:23.210318+00:00"
   },
   {
    "key": "document",
@@ -229,10 +229,10 @@
    "blurb": "Document-AI tooling — OCR, PDF extraction, document parsing, layout, tables & understanding.",
    "url": "https://document.kymatalabs.com",
    "accent": "#4f46e5",
-   "count": 228,
+   "count": 227,
    "top": {
     "name": "opendatalab/MinerU",
-    "momentum": 86
+    "momentum": 87
    },
    "categories": [
     "Document Parsing",
@@ -240,7 +240,7 @@
     "PDF Extraction",
     "VLM & Understanding"
    ],
-   "generated_at": "2026-11-29T18:53:23.158547+00:00"
+   "generated_at": "2026-12-02T08:16:23.750300+00:00"
   },
   {
    "key": "observability",
@@ -260,7 +260,7 @@
     "LLMOps Platforms",
     "Tracing & Spans"
    ],
-   "generated_at": "2026-11-29T19:26:15.572351+00:00"
+   "generated_at": "2026-12-02T09:09:33.269851+00:00"
   },
   {
    "key": "stack",
@@ -281,7 +281,7 @@
     "Vector DB",
     "LLMOps"
    ],
-   "generated_at": "2026-11-30T22:43:22.097940+00:00"
+   "generated_at": "2026-12-02T07:02:59.856769+00:00"
   },
   {
    "key": "model",
@@ -297,12 +297,12 @@
     "momentum": null
    },
    "categories": [
+    "3D",
     "Audio",
     "Embeddings",
-    "Image",
-    "Multimodal"
+    "Image"
    ],
-   "generated_at": "2026-11-30T22:57:17.233022+00:00"
+   "generated_at": "2026-12-02T07:18:37.103314+00:00"
   },
   {
    "key": "mcp",
@@ -312,9 +312,9 @@
    "url": "https://mcp.kymatalabs.com",
    "accent": "#06b6d4",
    "count_key": "server_count",
-   "count": 35468,
+   "count": 35387,
    "top": {
-    "name": "site.chatgpt.kyonah.tradecheck-agent-orders/tradecheck",
+    "name": "io.github.yy31104/clipmind",
     "momentum": null
    },
    "categories": [
@@ -323,7 +323,7 @@
     "Cloud & Infrastructure",
     "Code & Git"
    ],
-   "generated_at": "2026-12-02T02:16:11.365114+00:00",
+   "generated_at": "2026-12-02T20:19:52.600101+00:00",
    "coverage_note": "Check source coverage on the index; this count is not proof of a complete registry."
   },
   {
@@ -345,7 +345,7 @@
     "Autonomous",
     "Framework"
    ],
-   "generated_at": "2026-11-29T18:19:35.038385+00:00"
+   "generated_at": "2026-12-02T07:17:52.067687+00:00"
   }
  ]
 }
