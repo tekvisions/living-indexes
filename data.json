@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T11:43:27.951099+00:00",
- "total_indexed": 38620,
+ "generated_at": "2026-12-04T18:07:22.129704+00:00",
+ "total_indexed": 38791,
  "indexes": [
   {
    "key": "skill",
@@ -9,7 +9,7 @@
    "blurb": "Claude Code & AI-agent skills — skills, subagents, slash-commands, hooks.",
    "url": "https://skill.kymatalabs.com",
    "accent": "#b3651f",
-   "count": 279,
+   "count": 280,
    "top": {
     "name": "morluto/rea",
     "momentum": 87
@@ -20,7 +20,7 @@
     "Subagents",
     "Commands & Hooks"
    ],
-   "generated_at": "2026-12-03T10:31:29.931967+00:00"
+   "generated_at": "2026-12-04T17:15:47.895754+00:00"
   },
   {
    "key": "eval",
@@ -32,7 +32,7 @@
    "count": 283,
    "top": {
     "name": "ifixai-ai/iFixAi",
-    "momentum": 87
+    "momentum": 86
    },
    "categories": [
     "Red Teaming & Safety",
@@ -40,7 +40,7 @@
     "Agent Eval",
     "RAG Eval"
    ],
-   "generated_at": "2026-12-03T10:43:22.272442+00:00"
+   "generated_at": "2026-12-04T17:28:29.049153+00:00"
   },
   {
    "key": "local",
@@ -60,7 +60,7 @@
     "Inference Engines",
     "Runners"
    ],
-   "generated_at": "2026-12-03T10:44:31.714697+00:00"
+   "generated_at": "2026-12-04T17:29:17.281250+00:00"
   },
   {
    "key": "prompt",
@@ -76,11 +76,11 @@
    },
    "categories": [
     "Optimization & Tooling",
-    "System Prompts",
     "Prompt Packs",
+    "System Prompts",
     "Image & Multimodal"
    ],
-   "generated_at": "2026-12-03T10:48:34.595127+00:00"
+   "generated_at": "2026-12-04T17:31:40.686347+00:00"
   },
   {
    "key": "rag",
@@ -100,7 +100,7 @@
     "Reranking",
     "RAG Frameworks"
    ],
-   "generated_at": "2026-12-03T11:00:02.997475+00:00"
+   "generated_at": "2026-12-04T17:44:14.146347+00:00"
   },
   {
    "key": "diffusion",
@@ -120,7 +120,7 @@
     "ComfyUI & Nodes",
     "Editing & Control"
    ],
-   "generated_at": "2026-12-03T11:10:31.886542+00:00"
+   "generated_at": "2026-12-04T17:50:32.562469+00:00"
   },
   {
    "key": "voice",
@@ -129,7 +129,7 @@
    "blurb": "Voice & speech AI — text-to-speech, speech recognition, voice cloning, realtime voice agents.",
    "url": "https://voice.kymatalabs.com",
    "accent": "#b6ff2e",
-   "count": 292,
+   "count": 289,
    "top": {
     "name": "debpalash/VoiceStudio",
     "momentum": 87
@@ -140,7 +140,7 @@
     "Voice Cloning & Conversion",
     "Toolkits & Frameworks"
    ],
-   "generated_at": "2026-12-02T07:03:53.233607+00:00"
+   "generated_at": "2026-12-03T11:46:15.986907+00:00"
   },
   {
    "key": "dataset",
@@ -180,7 +180,7 @@
     "Fine-Tuning Tools",
     "Training Frameworks"
    ],
-   "generated_at": "2026-12-03T11:26:35.888378+00:00"
+   "generated_at": "2026-12-04T17:54:14.869036+00:00"
   },
   {
    "key": "gateway",
@@ -189,7 +189,7 @@
    "blurb": "LLM gateways, proxies & routers — the routing layer between apps and model providers.",
    "url": "https://gateway.kymatalabs.com",
    "accent": "#2ee6c6",
-   "count": 218,
+   "count": 219,
    "top": {
     "name": "cheaper-inference/OmniRoute",
     "momentum": 87
@@ -200,7 +200,7 @@
     "Self-Hosted Platforms",
     "Observability Gateways"
    ],
-   "generated_at": "2026-12-02T07:53:48.264218+00:00"
+   "generated_at": "2026-12-03T12:32:21.363982+00:00"
   },
   {
    "key": "agent",
@@ -209,7 +209,7 @@
    "blurb": "AI agent frameworks — multi-agent, autonomous agents, orchestration, memory & agent SDKs.",
    "url": "https://agents.kymatalabs.com",
    "accent": "#b07cff",
-   "count": 279,
+   "count": 277,
    "top": {
     "name": "deepseek-ai/deepseek-harness",
     "momentum": 87
@@ -220,7 +220,7 @@
     "Memory & State",
     "Orchestration"
    ],
-   "generated_at": "2026-12-02T08:04:23.210318+00:00"
+   "generated_at": "2026-12-03T12:41:15.530723+00:00"
   },
   {
    "key": "document",
@@ -229,9 +229,9 @@
    "blurb": "Document-AI tooling — OCR, PDF extraction, document parsing, layout, tables & understanding.",
    "url": "https://document.kymatalabs.com",
    "accent": "#4f46e5",
-   "count": 227,
+   "count": 228,
    "top": {
-    "name": "opendatalab/MinerU",
+    "name": "PaddlePaddle/PaddleOCR",
     "momentum": 87
    },
    "categories": [
@@ -240,7 +240,7 @@
     "PDF Extraction",
     "VLM & Understanding"
    ],
-   "generated_at": "2026-12-02T08:16:23.750300+00:00"
+   "generated_at": "2026-12-03T12:54:11.490577+00:00"
   },
   {
    "key": "observability",
@@ -281,7 +281,7 @@
     "Vector DB",
     "LLMOps"
    ],
-   "generated_at": "2026-12-02T07:02:59.856769+00:00"
+   "generated_at": "2026-12-03T11:44:45.765195+00:00"
   },
   {
    "key": "model",
@@ -293,16 +293,16 @@
    "count_key": "model_count",
    "count": 150,
    "top": {
-    "name": "Inkling-2-Mini",
+    "name": "Ergo",
     "momentum": null
    },
    "categories": [
-    "3D",
     "Audio",
     "Embeddings",
-    "Image"
+    "Image",
+    "Other"
    ],
-   "generated_at": "2026-12-02T07:18:37.103314+00:00"
+   "generated_at": "2026-12-03T12:04:40.531750+00:00"
   },
   {
    "key": "mcp",
@@ -312,18 +312,18 @@
    "url": "https://mcp.kymatalabs.com",
    "accent": "#06b6d4",
    "count_key": "server_count",
-   "count": 35387,
+   "count": 35560,
    "top": {
-    "name": "io.github.yy31104/clipmind",
+    "name": "io.github.smtping/smtping-mcp",
     "momentum": null
    },
    "categories": [
     "AI & Models",
     "Browser Automation",
-    "Cloud & Infrastructure",
-    "Code & Git"
+    "Business Operations",
+    "Cloud & Infrastructure"
    ],
-   "generated_at": "2026-12-02T20:19:52.600101+00:00",
+   "generated_at": "2026-12-04T03:00:36.502379+00:00",
    "coverage_note": "Check source coverage on the index; this count is not proof of a complete registry."
   },
   {
@@ -345,7 +345,7 @@
     "Autonomous",
     "Framework"
    ],
-   "generated_at": "2026-12-02T07:17:52.067687+00:00"
+   "generated_at": "2026-12-03T12:04:29.548165+00:00"
   }
  ]
 }
