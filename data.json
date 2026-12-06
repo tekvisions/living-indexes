@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T18:09:21.332924+00:00",
- "total_indexed": 39078,
+ "generated_at": "2026-12-06T17:59:17.117837+00:00",
+ "total_indexed": 39492,
  "indexes": [
   {
    "key": "skill",
@@ -20,7 +20,7 @@
     "Subagents",
     "Commands & Hooks"
    ],
-   "generated_at": "2026-12-05T17:24:17.299091+00:00"
+   "generated_at": "2026-12-06T17:22:57.669926+00:00"
   },
   {
    "key": "eval",
@@ -35,12 +35,12 @@
     "momentum": 86
    },
    "categories": [
-    "Red Teaming & Safety",
     "Observability",
+    "Red Teaming & Safety",
     "Agent Eval",
     "RAG Eval"
    ],
-   "generated_at": "2026-12-05T17:31:50.158573+00:00"
+   "generated_at": "2026-12-06T17:29:11.410709+00:00"
   },
   {
    "key": "local",
@@ -60,7 +60,7 @@
     "Inference Engines",
     "Runners"
    ],
-   "generated_at": "2026-12-05T17:32:52.920440+00:00"
+   "generated_at": "2026-12-06T17:30:14.883826+00:00"
   },
   {
    "key": "prompt",
@@ -80,7 +80,7 @@
     "System Prompts",
     "Image & Multimodal"
    ],
-   "generated_at": "2026-12-05T17:36:00.435134+00:00"
+   "generated_at": "2026-12-06T17:32:07.529383+00:00"
   },
   {
    "key": "rag",
@@ -100,7 +100,7 @@
     "Reranking",
     "RAG Frameworks"
    ],
-   "generated_at": "2026-12-05T17:46:41.627789+00:00"
+   "generated_at": "2026-12-06T17:40:37.227912+00:00"
   },
   {
    "key": "diffusion",
@@ -120,7 +120,7 @@
     "ComfyUI & Nodes",
     "Editing & Control"
    ],
-   "generated_at": "2026-12-05T17:52:05.925635+00:00"
+   "generated_at": "2026-12-06T17:45:19.963435+00:00"
   },
   {
    "key": "voice",
@@ -129,7 +129,7 @@
    "blurb": "Voice & speech AI — text-to-speech, speech recognition, voice cloning, realtime voice agents.",
    "url": "https://voice.kymatalabs.com",
    "accent": "#b6ff2e",
-   "count": 289,
+   "count": 288,
    "top": {
     "name": "debpalash/VoiceStudio",
     "momentum": 87
@@ -140,7 +140,7 @@
     "Voice Cloning & Conversion",
     "Toolkits & Frameworks"
    ],
-   "generated_at": "2026-12-03T11:46:15.986907+00:00"
+   "generated_at": "2026-12-05T18:12:21.669606+00:00"
   },
   {
    "key": "dataset",
@@ -160,7 +160,7 @@
     "Synthetic Data",
     "Augmentation"
    ],
-   "generated_at": "2026-12-04T18:23:15.783734+00:00"
+   "generated_at": "2026-12-05T18:25:59.255492+00:00"
   },
   {
    "key": "finetune",
@@ -180,7 +180,7 @@
     "Fine-Tuning Tools",
     "Training Frameworks"
    ],
-   "generated_at": "2026-12-05T17:55:20.709139+00:00"
+   "generated_at": "2026-12-06T17:49:53.470643+00:00"
   },
   {
    "key": "gateway",
@@ -189,7 +189,7 @@
    "blurb": "LLM gateways, proxies & routers — the routing layer between apps and model providers.",
    "url": "https://gateway.kymatalabs.com",
    "accent": "#2ee6c6",
-   "count": 223,
+   "count": 224,
    "top": {
     "name": "cheaper-inference/OmniRoute",
     "momentum": 87
@@ -200,7 +200,7 @@
     "Self-Hosted Platforms",
     "Observability Gateways"
    ],
-   "generated_at": "2026-12-04T18:58:34.119358+00:00"
+   "generated_at": "2026-12-05T18:44:48.865883+00:00"
   },
   {
    "key": "agent",
@@ -212,7 +212,7 @@
    "count": 277,
    "top": {
     "name": "deepseek-ai/deepseek-harness",
-    "momentum": 87
+    "momentum": 88
    },
    "categories": [
     "Agent Frameworks",
@@ -220,7 +220,7 @@
     "Memory & State",
     "Orchestration"
    ],
-   "generated_at": "2026-12-04T19:13:20.094075+00:00"
+   "generated_at": "2026-12-05T18:49:15.883204+00:00"
   },
   {
    "key": "document",
@@ -229,7 +229,7 @@
    "blurb": "Document-AI tooling — OCR, PDF extraction, document parsing, layout, tables & understanding.",
    "url": "https://document.kymatalabs.com",
    "accent": "#4f46e5",
-   "count": 227,
+   "count": 226,
    "top": {
     "name": "PaddlePaddle/PaddleOCR",
     "momentum": 87
@@ -240,7 +240,7 @@
     "PDF Extraction",
     "VLM & Understanding"
    ],
-   "generated_at": "2026-12-04T19:27:51.373204+00:00"
+   "generated_at": "2026-12-05T18:58:34.325992+00:00"
   },
   {
    "key": "observability",
@@ -249,7 +249,7 @@
    "blurb": "LLM & AI observability — tracing, monitoring & cost analytics, online eval, agent observability, ML-drift.",
    "url": "https://observability.kymatalabs.com",
    "accent": "#ffb02e",
-   "count": 164,
+   "count": 165,
    "top": {
     "name": "langfuse/langfuse",
     "momentum": 86
@@ -260,7 +260,7 @@
     "LLMOps Platforms",
     "Tracing & Spans"
    ],
-   "generated_at": "2026-12-04T19:47:51.151414+00:00"
+   "generated_at": "2026-12-05T19:24:34.679837+00:00"
   },
   {
    "key": "stack",
@@ -281,7 +281,7 @@
     "Vector DB",
     "LLMOps"
    ],
-   "generated_at": "2026-12-04T18:08:20.491425+00:00"
+   "generated_at": "2026-12-05T18:10:36.308015+00:00"
   },
   {
    "key": "model",
@@ -302,7 +302,7 @@
     "Image",
     "Multimodal"
    ],
-   "generated_at": "2026-12-04T18:27:23.110157+00:00"
+   "generated_at": "2026-12-05T18:27:49.878278+00:00"
   },
   {
    "key": "mcp",
@@ -312,9 +312,9 @@
    "url": "https://mcp.kymatalabs.com",
    "accent": "#06b6d4",
    "count_key": "server_count",
-   "count": 35844,
+   "count": 36258,
    "top": {
-    "name": "so.rectify/rectify",
+    "name": "io.usefulapi/ready2order",
     "momentum": null
    },
    "categories": [
@@ -323,7 +323,7 @@
     "Business Operations",
     "Cloud & Infrastructure"
    ],
-   "generated_at": "2026-12-04T18:28:56.492245+00:00",
+   "generated_at": "2026-12-06T09:28:01.601592+00:00",
    "coverage_note": "Check source coverage on the index; this count is not proof of a complete registry."
   },
   {
@@ -345,7 +345,7 @@
     "Autonomous",
     "Framework"
    ],
-   "generated_at": "2026-12-04T18:24:16.736263+00:00"
+   "generated_at": "2026-12-05T18:26:32.113234+00:00"
   }
  ]
 }
