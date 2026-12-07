@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T17:59:17.117837+00:00",
- "total_indexed": 39492,
+ "generated_at": "2026-12-07T23:00:45.451448+00:00",
+ "total_indexed": 40185,
  "indexes": [
   {
    "key": "skill",
@@ -20,7 +20,7 @@
     "Subagents",
     "Commands & Hooks"
    ],
-   "generated_at": "2026-12-06T17:22:57.669926+00:00"
+   "generated_at": "2026-12-07T22:03:01.013678+00:00"
   },
   {
    "key": "eval",
@@ -29,10 +29,10 @@
    "blurb": "LLM & agent evaluation, benchmark, observability and red-teaming tools.",
    "url": "https://eval.kymatalabs.com",
    "accent": "#7fae2c",
-   "count": 283,
+   "count": 284,
    "top": {
     "name": "ifixai-ai/iFixAi",
-    "momentum": 86
+    "momentum": 87
    },
    "categories": [
     "Observability",
@@ -40,7 +40,7 @@
     "Agent Eval",
     "RAG Eval"
    ],
-   "generated_at": "2026-12-06T17:29:11.410709+00:00"
+   "generated_at": "2026-12-07T22:09:44.337351+00:00"
   },
   {
    "key": "local",
@@ -49,7 +49,7 @@
    "blurb": "Run LLMs on your own hardware — inference engines, runners, quantization.",
    "url": "https://localllm.kymatalabs.com",
    "accent": "#1f5bff",
-   "count": 242,
+   "count": 244,
    "top": {
     "name": "unslothai/unsloth",
     "momentum": 87
@@ -60,7 +60,7 @@
     "Inference Engines",
     "Runners"
    ],
-   "generated_at": "2026-12-06T17:30:14.883826+00:00"
+   "generated_at": "2026-12-07T22:11:03.254692+00:00"
   },
   {
    "key": "prompt",
@@ -80,7 +80,7 @@
     "System Prompts",
     "Image & Multimodal"
    ],
-   "generated_at": "2026-12-06T17:32:07.529383+00:00"
+   "generated_at": "2026-12-07T22:15:17.413973+00:00"
   },
   {
    "key": "rag",
@@ -89,7 +89,7 @@
    "blurb": "Retrieval-augmented-generation — RAG frameworks, vector DBs, embeddings, reranking.",
    "url": "https://rag.kymatalabs.com",
    "accent": "#5b4bff",
-   "count": 222,
+   "count": 221,
    "top": {
     "name": "Graphify-Labs/graphify",
     "momentum": 87
@@ -100,7 +100,7 @@
     "Reranking",
     "RAG Frameworks"
    ],
-   "generated_at": "2026-12-06T17:40:37.227912+00:00"
+   "generated_at": "2026-12-07T22:31:44.008150+00:00"
   },
   {
    "key": "diffusion",
@@ -109,7 +109,7 @@
    "blurb": "AI image & video generation — diffusion models, ComfyUI nodes, video gen, editing, training.",
    "url": "https://diffusion.kymatalabs.com",
    "accent": "#c77dff",
-   "count": 258,
+   "count": 257,
    "top": {
     "name": "Comfy-Org/ComfyUI",
     "momentum": 87
@@ -120,7 +120,7 @@
     "ComfyUI & Nodes",
     "Editing & Control"
    ],
-   "generated_at": "2026-12-06T17:45:19.963435+00:00"
+   "generated_at": "2026-12-07T22:41:23.289136+00:00"
   },
   {
    "key": "voice",
@@ -180,7 +180,7 @@
     "Fine-Tuning Tools",
     "Training Frameworks"
    ],
-   "generated_at": "2026-12-06T17:49:53.470643+00:00"
+   "generated_at": "2026-12-07T22:47:34.886263+00:00"
   },
   {
    "key": "gateway",
@@ -189,7 +189,7 @@
    "blurb": "LLM gateways, proxies & routers — the routing layer between apps and model providers.",
    "url": "https://gateway.kymatalabs.com",
    "accent": "#2ee6c6",
-   "count": 224,
+   "count": 223,
    "top": {
     "name": "cheaper-inference/OmniRoute",
     "momentum": 87
@@ -200,7 +200,7 @@
     "Self-Hosted Platforms",
     "Observability Gateways"
    ],
-   "generated_at": "2026-12-05T18:44:48.865883+00:00"
+   "generated_at": "2026-12-06T18:41:29.964092+00:00"
   },
   {
    "key": "agent",
@@ -209,10 +209,10 @@
    "blurb": "AI agent frameworks — multi-agent, autonomous agents, orchestration, memory & agent SDKs.",
    "url": "https://agents.kymatalabs.com",
    "accent": "#b07cff",
-   "count": 277,
+   "count": 278,
    "top": {
     "name": "deepseek-ai/deepseek-harness",
-    "momentum": 88
+    "momentum": 87
    },
    "categories": [
     "Agent Frameworks",
@@ -220,7 +220,7 @@
     "Memory & State",
     "Orchestration"
    ],
-   "generated_at": "2026-12-05T18:49:15.883204+00:00"
+   "generated_at": "2026-12-06T18:46:19.473912+00:00"
   },
   {
    "key": "document",
@@ -231,7 +231,7 @@
    "accent": "#4f46e5",
    "count": 226,
    "top": {
-    "name": "PaddlePaddle/PaddleOCR",
+    "name": "opendatalab/MinerU",
     "momentum": 87
    },
    "categories": [
@@ -240,7 +240,7 @@
     "PDF Extraction",
     "VLM & Understanding"
    ],
-   "generated_at": "2026-12-05T18:58:34.325992+00:00"
+   "generated_at": "2026-12-06T18:53:26.927986+00:00"
   },
   {
    "key": "observability",
@@ -249,7 +249,7 @@
    "blurb": "LLM & AI observability — tracing, monitoring & cost analytics, online eval, agent observability, ML-drift.",
    "url": "https://observability.kymatalabs.com",
    "accent": "#ffb02e",
-   "count": 165,
+   "count": 166,
    "top": {
     "name": "langfuse/langfuse",
     "momentum": 86
@@ -260,7 +260,7 @@
     "LLMOps Platforms",
     "Tracing & Spans"
    ],
-   "generated_at": "2026-12-05T19:24:34.679837+00:00"
+   "generated_at": "2026-12-06T19:24:01.439472+00:00"
   },
   {
    "key": "stack",
@@ -281,7 +281,7 @@
     "Vector DB",
     "LLMOps"
    ],
-   "generated_at": "2026-12-05T18:10:36.308015+00:00"
+   "generated_at": "2026-12-06T17:59:51.530672+00:00"
   },
   {
    "key": "model",
@@ -302,7 +302,7 @@
     "Image",
     "Multimodal"
    ],
-   "generated_at": "2026-12-05T18:27:49.878278+00:00"
+   "generated_at": "2026-12-06T18:19:12.516993+00:00"
   },
   {
    "key": "mcp",
@@ -312,9 +312,9 @@
    "url": "https://mcp.kymatalabs.com",
    "accent": "#06b6d4",
    "count_key": "server_count",
-   "count": 36258,
+   "count": 36949,
    "top": {
-    "name": "io.usefulapi/ready2order",
+    "name": "ski.drive/drive-ski",
     "momentum": null
    },
    "categories": [
@@ -323,7 +323,7 @@
     "Business Operations",
     "Cloud & Infrastructure"
    ],
-   "generated_at": "2026-12-06T09:28:01.601592+00:00",
+   "generated_at": "2026-12-07T14:59:05.094293+00:00",
    "coverage_note": "Check source coverage on the index; this count is not proof of a complete registry."
   },
   {
@@ -345,7 +345,7 @@
     "Autonomous",
     "Framework"
    ],
-   "generated_at": "2026-12-05T18:26:32.113234+00:00"
+   "generated_at": "2026-12-06T18:17:25.039703+00:00"
   }
  ]
 }
