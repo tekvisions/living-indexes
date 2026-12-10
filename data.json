@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T21:27:14.126759+00:00",
- "total_indexed": 40192,
+ "generated_at": "2026-12-10T00:12:19.994885+00:00",
+ "total_indexed": 40068,
  "indexes": [
   {
    "key": "skill",
@@ -20,7 +20,7 @@
     "Subagents",
     "Commands & Hooks"
    ],
-   "generated_at": "2026-12-08T20:44:05.112011+00:00"
+   "generated_at": "2026-12-09T23:37:53.678091+00:00"
   },
   {
    "key": "eval",
@@ -60,7 +60,7 @@
     "Inference Engines",
     "Runners"
    ],
-   "generated_at": "2026-12-08T20:57:57.100287+00:00"
+   "generated_at": "2026-12-09T23:44:06.007316+00:00"
   },
   {
    "key": "prompt",
@@ -80,7 +80,7 @@
     "System Prompts",
     "Image & Multimodal"
    ],
-   "generated_at": "2026-12-08T20:59:52.023536+00:00"
+   "generated_at": "2026-12-09T23:45:56.434093+00:00"
   },
   {
    "key": "rag",
@@ -100,7 +100,7 @@
     "Reranking",
     "RAG Frameworks"
    ],
-   "generated_at": "2026-12-08T21:10:45.505546+00:00"
+   "generated_at": "2026-12-09T23:54:52.116755+00:00"
   },
   {
    "key": "diffusion",
@@ -120,7 +120,7 @@
     "ComfyUI & Nodes",
     "Editing & Control"
    ],
-   "generated_at": "2026-12-08T21:16:26.732047+00:00"
+   "generated_at": "2026-12-09T23:58:42.344111+00:00"
   },
   {
    "key": "voice",
@@ -129,10 +129,10 @@
    "blurb": "Voice & speech AI — text-to-speech, speech recognition, voice cloning, realtime voice agents.",
    "url": "https://voice.kymatalabs.com",
    "accent": "#b6ff2e",
-   "count": 290,
+   "count": 288,
    "top": {
-    "name": "OpenMontageInc/OpenMontage",
-    "momentum": 85
+    "name": "debpalash/VoiceStudio",
+    "momentum": 87
    },
    "categories": [
     "Speech-to-Text",
@@ -140,7 +140,7 @@
     "Voice Cloning & Conversion",
     "Toolkits & Frameworks"
    ],
-   "generated_at": "2026-12-07T23:03:35.932945+00:00"
+   "generated_at": "2026-12-08T21:28:10.013883+00:00"
   },
   {
    "key": "dataset",
@@ -160,7 +160,7 @@
     "Synthetic Data",
     "Augmentation"
    ],
-   "generated_at": "2026-12-07T23:18:54.485176+00:00"
+   "generated_at": "2026-12-08T21:35:05.778584+00:00"
   },
   {
    "key": "finetune",
@@ -180,7 +180,7 @@
     "Fine-Tuning Tools",
     "Training Frameworks"
    ],
-   "generated_at": "2026-12-08T21:19:10.596261+00:00"
+   "generated_at": "2026-12-10T00:00:38.508584+00:00"
   },
   {
    "key": "gateway",
@@ -200,7 +200,7 @@
     "Self-Hosted Platforms",
     "Observability Gateways"
    ],
-   "generated_at": "2026-12-07T23:46:38.129846+00:00"
+   "generated_at": "2026-12-08T21:54:42.396875+00:00"
   },
   {
    "key": "agent",
@@ -220,7 +220,7 @@
     "Orchestration",
     "Memory & State"
    ],
-   "generated_at": "2026-12-07T23:53:03.584945+00:00"
+   "generated_at": "2026-12-08T21:58:37.092565+00:00"
   },
   {
    "key": "document",
@@ -231,8 +231,8 @@
    "accent": "#4f46e5",
    "count": 226,
    "top": {
-    "name": "PaddlePaddle/PaddleOCR",
-    "momentum": 86
+    "name": "opendatalab/MinerU",
+    "momentum": 87
    },
    "categories": [
     "Document Parsing",
@@ -240,7 +240,7 @@
     "PDF Extraction",
     "VLM & Understanding"
    ],
-   "generated_at": "2026-12-08T00:03:43.258067+00:00"
+   "generated_at": "2026-12-08T22:05:28.892521+00:00"
   },
   {
    "key": "observability",
@@ -260,7 +260,7 @@
     "LLMOps Platforms",
     "Tracing & Spans"
    ],
-   "generated_at": "2026-12-08T00:36:31.800189+00:00"
+   "generated_at": "2026-12-08T22:29:18.164027+00:00"
   },
   {
    "key": "stack",
@@ -272,8 +272,8 @@
    "count_key": "repo_count",
    "count": 24,
    "top": {
-    "name": "browser-use",
-    "momentum": 94
+    "name": "weaviate",
+    "momentum": 96
    },
    "categories": [
     "Agents",
@@ -281,7 +281,7 @@
     "Vector DB",
     "LLMOps"
    ],
-   "generated_at": "2026-12-07T23:00:57.523752+00:00"
+   "generated_at": "2026-12-08T21:28:07.278372+00:00"
   },
   {
    "key": "model",
@@ -297,12 +297,12 @@
     "momentum": null
    },
    "categories": [
+    "3D",
     "Audio",
     "Embeddings",
-    "Image",
-    "Multimodal"
+    "Image"
    ],
-   "generated_at": "2026-12-07T23:23:35.155934+00:00"
+   "generated_at": "2026-12-08T21:35:52.807058+00:00"
   },
   {
    "key": "mcp",
@@ -312,9 +312,9 @@
    "url": "https://mcp.kymatalabs.com",
    "accent": "#06b6d4",
    "count_key": "server_count",
-   "count": 36949,
+   "count": 36827,
    "top": {
-    "name": "ski.drive/drive-ski",
+    "name": "io.github.wdhens/paid-data-feeds",
     "momentum": null
    },
    "categories": [
@@ -323,7 +323,7 @@
     "Business Operations",
     "Cloud & Infrastructure"
    ],
-   "generated_at": "2026-12-07T14:59:05.094293+00:00",
+   "generated_at": "2026-12-09T13:49:40.667844+00:00",
    "coverage_note": "Check source coverage on the index; this count is not proof of a complete registry."
   },
   {
@@ -345,7 +345,7 @@
     "Autonomous",
     "Framework"
    ],
-   "generated_at": "2026-12-07T23:20:10.877064+00:00"
+   "generated_at": "2026-12-08T21:36:03.377094+00:00"
   }
  ]
 }
