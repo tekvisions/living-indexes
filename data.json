@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T02:43:50.441498+00:00",
- "total_indexed": 40074,
+ "generated_at": "2026-12-12T02:35:44.385645+00:00",
+ "total_indexed": 40229,
  "indexes": [
   {
    "key": "skill",
@@ -9,7 +9,7 @@
    "blurb": "Claude Code & AI-agent skills — skills, subagents, slash-commands, hooks.",
    "url": "https://skill.kymatalabs.com",
    "accent": "#b3651f",
-   "count": 281,
+   "count": 282,
    "top": {
     "name": "morluto/rea",
     "momentum": 87
@@ -20,7 +20,7 @@
     "Subagents",
     "Commands & Hooks"
    ],
-   "generated_at": "2026-12-11T01:49:49.466242+00:00"
+   "generated_at": "2026-12-12T01:46:28.916970+00:00"
   },
   {
    "key": "eval",
@@ -60,7 +60,7 @@
     "Inference Engines",
     "Runners"
    ],
-   "generated_at": "2026-12-11T02:04:02.068935+00:00"
+   "generated_at": "2026-12-12T01:57:11.046872+00:00"
   },
   {
    "key": "prompt",
@@ -80,7 +80,7 @@
     "System Prompts",
     "Image & Multimodal"
    ],
-   "generated_at": "2026-12-11T02:08:48.450772+00:00"
+   "generated_at": "2026-12-12T01:58:57.753131+00:00"
   },
   {
    "key": "rag",
@@ -91,7 +91,7 @@
    "accent": "#5b4bff",
    "count": 220,
    "top": {
-    "name": "Graphify-Labs/graphify",
+    "name": "Shubhamsaboo/awesome-llm-apps",
     "momentum": 87
    },
    "categories": [
@@ -100,7 +100,7 @@
     "Reranking",
     "RAG Frameworks"
    ],
-   "generated_at": "2026-12-11T02:21:17.786996+00:00"
+   "generated_at": "2026-12-12T02:11:26.753033+00:00"
   },
   {
    "key": "diffusion",
@@ -120,7 +120,7 @@
     "ComfyUI & Nodes",
     "Editing & Control"
    ],
-   "generated_at": "2026-12-11T02:28:30.829820+00:00"
+   "generated_at": "2026-12-12T02:19:47.965256+00:00"
   },
   {
    "key": "voice",
@@ -129,7 +129,7 @@
    "blurb": "Voice & speech AI — text-to-speech, speech recognition, voice cloning, realtime voice agents.",
    "url": "https://voice.kymatalabs.com",
    "accent": "#b6ff2e",
-   "count": 290,
+   "count": 289,
    "top": {
     "name": "debpalash/VoiceStudio",
     "momentum": 87
@@ -140,7 +140,7 @@
     "Voice Cloning & Conversion",
     "Toolkits & Frameworks"
    ],
-   "generated_at": "2026-12-10T00:13:18.515111+00:00"
+   "generated_at": "2026-12-11T14:31:30.733179+00:00"
   },
   {
    "key": "dataset",
@@ -160,7 +160,7 @@
     "Synthetic Data",
     "Augmentation"
    ],
-   "generated_at": "2026-12-10T00:22:44.004717+00:00"
+   "generated_at": "2026-12-11T02:54:38.714181+00:00"
   },
   {
    "key": "finetune",
@@ -169,7 +169,7 @@
    "blurb": "Make your own model — fine-tuning frameworks, PEFT/LoRA, RLHF/DPO, training data.",
    "url": "https://finetune.kymatalabs.com",
    "accent": "#ff6a00",
-   "count": 185,
+   "count": 186,
    "top": {
     "name": "unslothai/unsloth",
     "momentum": 87
@@ -180,7 +180,7 @@
     "Fine-Tuning Tools",
     "Training Frameworks"
    ],
-   "generated_at": "2026-12-11T02:33:01.512594+00:00"
+   "generated_at": "2026-12-12T02:24:05.445077+00:00"
   },
   {
    "key": "gateway",
@@ -200,7 +200,7 @@
     "Self-Hosted Platforms",
     "Observability Gateways"
    ],
-   "generated_at": "2026-12-10T00:48:41.168146+00:00"
+   "generated_at": "2026-12-11T03:19:09.187978+00:00"
   },
   {
    "key": "agent",
@@ -209,9 +209,9 @@
    "blurb": "AI agent frameworks — multi-agent, autonomous agents, orchestration, memory & agent SDKs.",
    "url": "https://agents.kymatalabs.com",
    "accent": "#b07cff",
-   "count": 280,
+   "count": 279,
    "top": {
-    "name": "Ebony-Vinyl/dsh-our-free-model",
+    "name": "deepseek-ai/deepseek-harness",
     "momentum": 87
    },
    "categories": [
@@ -220,7 +220,7 @@
     "Orchestration",
     "Memory & State"
    ],
-   "generated_at": "2026-12-10T00:57:45.437502+00:00"
+   "generated_at": "2026-12-11T14:31:34.570485+00:00"
   },
   {
    "key": "document",
@@ -260,7 +260,7 @@
     "LLMOps Platforms",
     "Tracing & Spans"
    ],
-   "generated_at": "2026-12-10T01:35:16.987616+00:00"
+   "generated_at": "2026-12-11T04:30:33.301086+00:00"
   },
   {
    "key": "stack",
@@ -273,7 +273,7 @@
    "count": 24,
    "top": {
     "name": "litellm",
-    "momentum": 95
+    "momentum": 94
    },
    "categories": [
     "Agents",
@@ -281,7 +281,7 @@
     "Vector DB",
     "LLMOps"
    ],
-   "generated_at": "2026-12-10T00:13:05.491785+00:00"
+   "generated_at": "2026-12-11T02:44:27.456440+00:00"
   },
   {
    "key": "model",
@@ -302,7 +302,7 @@
     "Embeddings",
     "Image"
    ],
-   "generated_at": "2026-12-10T00:23:09.907266+00:00"
+   "generated_at": "2026-12-11T02:55:35.301610+00:00"
   },
   {
    "key": "mcp",
@@ -312,9 +312,9 @@
    "url": "https://mcp.kymatalabs.com",
    "accent": "#06b6d4",
    "count_key": "server_count",
-   "count": 36827,
+   "count": 36982,
    "top": {
-    "name": "io.github.wdhens/paid-data-feeds",
+    "name": "vn.tuvithientuong/lich-am",
     "momentum": null
    },
    "categories": [
@@ -323,7 +323,7 @@
     "Business Operations",
     "Cloud & Infrastructure"
    ],
-   "generated_at": "2026-12-09T13:49:40.667844+00:00",
+   "generated_at": "2026-12-11T03:00:28.170254+00:00",
    "coverage_note": "Check source coverage on the index; this count is not proof of a complete registry."
   },
   {
@@ -345,7 +345,7 @@
     "Autonomous",
     "Framework"
    ],
-   "generated_at": "2026-12-10T00:23:23.971378+00:00"
+   "generated_at": "2026-12-11T02:55:21.126684+00:00"
   }
  ]
 }
