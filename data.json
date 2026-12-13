@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T02:35:44.385645+00:00",
- "total_indexed": 40229,
+ "generated_at": "2026-12-13T01:18:03.651482+00:00",
+ "total_indexed": 40981,
  "indexes": [
   {
    "key": "skill",
@@ -20,7 +20,7 @@
     "Subagents",
     "Commands & Hooks"
    ],
-   "generated_at": "2026-12-12T01:46:28.916970+00:00"
+   "generated_at": "2026-12-13T00:25:11.072811+00:00"
   },
   {
    "key": "eval",
@@ -60,7 +60,7 @@
     "Inference Engines",
     "Runners"
    ],
-   "generated_at": "2026-12-12T01:57:11.046872+00:00"
+   "generated_at": "2026-12-13T00:39:43.797586+00:00"
   },
   {
    "key": "prompt",
@@ -80,7 +80,7 @@
     "System Prompts",
     "Image & Multimodal"
    ],
-   "generated_at": "2026-12-12T01:58:57.753131+00:00"
+   "generated_at": "2026-12-13T00:42:49.144408+00:00"
   },
   {
    "key": "rag",
@@ -91,7 +91,7 @@
    "accent": "#5b4bff",
    "count": 220,
    "top": {
-    "name": "Shubhamsaboo/awesome-llm-apps",
+    "name": "Graphify-Labs/graphify",
     "momentum": 87
    },
    "categories": [
@@ -100,7 +100,7 @@
     "Reranking",
     "RAG Frameworks"
    ],
-   "generated_at": "2026-12-12T02:11:26.753033+00:00"
+   "generated_at": "2026-12-13T00:55:00.737101+00:00"
   },
   {
    "key": "diffusion",
@@ -109,7 +109,7 @@
    "blurb": "AI image & video generation — diffusion models, ComfyUI nodes, video gen, editing, training.",
    "url": "https://diffusion.kymatalabs.com",
    "accent": "#c77dff",
-   "count": 258,
+   "count": 257,
    "top": {
     "name": "Comfy-Org/ComfyUI",
     "momentum": 87
@@ -120,7 +120,7 @@
     "ComfyUI & Nodes",
     "Editing & Control"
    ],
-   "generated_at": "2026-12-12T02:19:47.965256+00:00"
+   "generated_at": "2026-12-13T01:01:59.665158+00:00"
   },
   {
    "key": "voice",
@@ -140,7 +140,7 @@
     "Voice Cloning & Conversion",
     "Toolkits & Frameworks"
    ],
-   "generated_at": "2026-12-11T14:31:30.733179+00:00"
+   "generated_at": "2026-12-12T02:37:53.919919+00:00"
   },
   {
    "key": "dataset",
@@ -149,7 +149,7 @@
    "blurb": "Data-centric AI tooling — labeling & annotation, synthetic data, curation, augmentation, dataset frameworks.",
    "url": "https://dataset.kymatalabs.com",
    "accent": "#d23a1e",
-   "count": 252,
+   "count": 253,
    "top": {
     "name": "xiaoyang111222/cn-math-taxonomy",
     "momentum": 89
@@ -160,7 +160,7 @@
     "Synthetic Data",
     "Augmentation"
    ],
-   "generated_at": "2026-12-11T02:54:38.714181+00:00"
+   "generated_at": "2026-12-12T02:52:07.237741+00:00"
   },
   {
    "key": "finetune",
@@ -180,7 +180,7 @@
     "Fine-Tuning Tools",
     "Training Frameworks"
    ],
-   "generated_at": "2026-12-12T02:24:05.445077+00:00"
+   "generated_at": "2026-12-13T01:06:21.923833+00:00"
   },
   {
    "key": "gateway",
@@ -200,7 +200,7 @@
     "Self-Hosted Platforms",
     "Observability Gateways"
    ],
-   "generated_at": "2026-12-11T03:19:09.187978+00:00"
+   "generated_at": "2026-12-12T03:14:45.384377+00:00"
   },
   {
    "key": "agent",
@@ -209,7 +209,7 @@
    "blurb": "AI agent frameworks — multi-agent, autonomous agents, orchestration, memory & agent SDKs.",
    "url": "https://agents.kymatalabs.com",
    "accent": "#b07cff",
-   "count": 279,
+   "count": 277,
    "top": {
     "name": "deepseek-ai/deepseek-harness",
     "momentum": 87
@@ -220,7 +220,7 @@
     "Orchestration",
     "Memory & State"
    ],
-   "generated_at": "2026-12-11T14:31:34.570485+00:00"
+   "generated_at": "2026-12-12T03:28:05.405316+00:00"
   },
   {
    "key": "document",
@@ -260,7 +260,7 @@
     "LLMOps Platforms",
     "Tracing & Spans"
    ],
-   "generated_at": "2026-12-11T04:30:33.301086+00:00"
+   "generated_at": "2026-12-12T04:20:36.279666+00:00"
   },
   {
    "key": "stack",
@@ -281,7 +281,7 @@
     "Vector DB",
     "LLMOps"
    ],
-   "generated_at": "2026-12-11T02:44:27.456440+00:00"
+   "generated_at": "2026-12-12T02:36:09.307182+00:00"
   },
   {
    "key": "model",
@@ -302,7 +302,7 @@
     "Embeddings",
     "Image"
    ],
-   "generated_at": "2026-12-11T02:55:35.301610+00:00"
+   "generated_at": "2026-12-12T02:54:48.824356+00:00"
   },
   {
    "key": "mcp",
@@ -312,9 +312,9 @@
    "url": "https://mcp.kymatalabs.com",
    "accent": "#06b6d4",
    "count_key": "server_count",
-   "count": 36982,
+   "count": 37736,
    "top": {
-    "name": "vn.tuvithientuong/lich-am",
+    "name": "me.openbrowser/openbrowser-ai",
     "momentum": null
    },
    "categories": [
@@ -323,7 +323,7 @@
     "Business Operations",
     "Cloud & Infrastructure"
    ],
-   "generated_at": "2026-12-11T03:00:28.170254+00:00",
+   "generated_at": "2026-12-12T16:18:48.745758+00:00",
    "coverage_note": "Check source coverage on the index; this count is not proof of a complete registry."
   },
   {
@@ -345,7 +345,7 @@
     "Autonomous",
     "Framework"
    ],
-   "generated_at": "2026-12-11T02:55:21.126684+00:00"
+   "generated_at": "2026-12-12T02:53:13.693957+00:00"
   }
  ]
 }
