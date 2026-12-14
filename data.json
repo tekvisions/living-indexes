@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T01:18:03.651482+00:00",
- "total_indexed": 40981,
+ "generated_at": "2026-12-14T01:05:37.950648+00:00",
+ "total_indexed": 41240,
  "indexes": [
   {
    "key": "skill",
@@ -9,7 +9,7 @@
    "blurb": "Claude Code & AI-agent skills — skills, subagents, slash-commands, hooks.",
    "url": "https://skill.kymatalabs.com",
    "accent": "#b3651f",
-   "count": 282,
+   "count": 283,
    "top": {
     "name": "morluto/rea",
     "momentum": 87
@@ -20,7 +20,7 @@
     "Subagents",
     "Commands & Hooks"
    ],
-   "generated_at": "2026-12-13T00:25:11.072811+00:00"
+   "generated_at": "2026-12-14T00:00:08.416728+00:00"
   },
   {
    "key": "eval",
@@ -49,7 +49,7 @@
    "blurb": "Run LLMs on your own hardware — inference engines, runners, quantization.",
    "url": "https://localllm.kymatalabs.com",
    "accent": "#1f5bff",
-   "count": 246,
+   "count": 245,
    "top": {
     "name": "unslothai/unsloth",
     "momentum": 87
@@ -60,7 +60,7 @@
     "Inference Engines",
     "Runners"
    ],
-   "generated_at": "2026-12-13T00:39:43.797586+00:00"
+   "generated_at": "2026-12-14T00:13:32.199181+00:00"
   },
   {
    "key": "prompt",
@@ -69,18 +69,18 @@
    "blurb": "Prompt-engineering resources — collections, system prompts, optimizers, guides.",
    "url": "https://prompt.kymatalabs.com",
    "accent": "#ff3b2f",
-   "count": 144,
+   "count": 145,
    "top": {
     "name": "DietrichGebert/ponytail",
     "momentum": 87
    },
    "categories": [
     "Optimization & Tooling",
-    "Prompt Packs",
     "System Prompts",
+    "Prompt Packs",
     "Image & Multimodal"
    ],
-   "generated_at": "2026-12-13T00:42:49.144408+00:00"
+   "generated_at": "2026-12-14T00:17:41.344526+00:00"
   },
   {
    "key": "rag",
@@ -100,7 +100,7 @@
     "Reranking",
     "RAG Frameworks"
    ],
-   "generated_at": "2026-12-13T00:55:00.737101+00:00"
+   "generated_at": "2026-12-14T00:34:13.974317+00:00"
   },
   {
    "key": "diffusion",
@@ -120,7 +120,7 @@
     "ComfyUI & Nodes",
     "Editing & Control"
    ],
-   "generated_at": "2026-12-13T01:01:59.665158+00:00"
+   "generated_at": "2026-12-14T00:42:39.676667+00:00"
   },
   {
    "key": "voice",
@@ -140,7 +140,7 @@
     "Voice Cloning & Conversion",
     "Toolkits & Frameworks"
    ],
-   "generated_at": "2026-12-12T02:37:53.919919+00:00"
+   "generated_at": "2026-12-13T01:19:37.143593+00:00"
   },
   {
    "key": "dataset",
@@ -160,7 +160,7 @@
     "Synthetic Data",
     "Augmentation"
    ],
-   "generated_at": "2026-12-12T02:52:07.237741+00:00"
+   "generated_at": "2026-12-13T01:35:20.758024+00:00"
   },
   {
    "key": "finetune",
@@ -180,7 +180,7 @@
     "Fine-Tuning Tools",
     "Training Frameworks"
    ],
-   "generated_at": "2026-12-13T01:06:21.923833+00:00"
+   "generated_at": "2026-12-14T00:48:10.043269+00:00"
   },
   {
    "key": "gateway",
@@ -200,7 +200,7 @@
     "Self-Hosted Platforms",
     "Observability Gateways"
    ],
-   "generated_at": "2026-12-12T03:14:45.384377+00:00"
+   "generated_at": "2026-12-13T01:57:39.815515+00:00"
   },
   {
    "key": "agent",
@@ -220,7 +220,7 @@
     "Orchestration",
     "Memory & State"
    ],
-   "generated_at": "2026-12-12T03:28:05.405316+00:00"
+   "generated_at": "2026-12-13T02:04:25.113056+00:00"
   },
   {
    "key": "document",
@@ -229,10 +229,10 @@
    "blurb": "Document-AI tooling — OCR, PDF extraction, document parsing, layout, tables & understanding.",
    "url": "https://document.kymatalabs.com",
    "accent": "#4f46e5",
-   "count": 227,
+   "count": 226,
    "top": {
     "name": "opendatalab/MinerU",
-    "momentum": 87
+    "momentum": 86
    },
    "categories": [
     "Document Parsing",
@@ -240,7 +240,7 @@
     "PDF Extraction",
     "VLM & Understanding"
    ],
-   "generated_at": "2026-12-10T01:07:29.156580+00:00"
+   "generated_at": "2026-12-13T02:21:19.586302+00:00"
   },
   {
    "key": "observability",
@@ -249,7 +249,7 @@
    "blurb": "LLM & AI observability — tracing, monitoring & cost analytics, online eval, agent observability, ML-drift.",
    "url": "https://observability.kymatalabs.com",
    "accent": "#ffb02e",
-   "count": 168,
+   "count": 167,
    "top": {
     "name": "langfuse/langfuse",
     "momentum": 86
@@ -260,7 +260,7 @@
     "LLMOps Platforms",
     "Tracing & Spans"
    ],
-   "generated_at": "2026-12-12T04:20:36.279666+00:00"
+   "generated_at": "2026-12-13T03:02:05.047655+00:00"
   },
   {
    "key": "stack",
@@ -281,7 +281,7 @@
     "Vector DB",
     "LLMOps"
    ],
-   "generated_at": "2026-12-12T02:36:09.307182+00:00"
+   "generated_at": "2026-12-13T01:18:05.961119+00:00"
   },
   {
    "key": "model",
@@ -302,7 +302,7 @@
     "Embeddings",
     "Image"
    ],
-   "generated_at": "2026-12-12T02:54:48.824356+00:00"
+   "generated_at": "2026-12-13T01:36:42.827519+00:00"
   },
   {
    "key": "mcp",
@@ -312,9 +312,9 @@
    "url": "https://mcp.kymatalabs.com",
    "accent": "#06b6d4",
    "count_key": "server_count",
-   "count": 37736,
+   "count": 37996,
    "top": {
-    "name": "me.openbrowser/openbrowser-ai",
+    "name": "io.github.iaduartec/project-bridge",
     "momentum": null
    },
    "categories": [
@@ -323,7 +323,7 @@
     "Business Operations",
     "Cloud & Infrastructure"
    ],
-   "generated_at": "2026-12-12T16:18:48.745758+00:00",
+   "generated_at": "2026-12-14T00:25:12.059784+00:00",
    "coverage_note": "Check source coverage on the index; this count is not proof of a complete registry."
   },
   {
@@ -345,7 +345,7 @@
     "Autonomous",
     "Framework"
    ],
-   "generated_at": "2026-12-12T02:53:13.693957+00:00"
+   "generated_at": "2026-12-13T01:36:19.492710+00:00"
   }
  ]
 }
