@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T04:24:33.125943+00:00",
- "total_indexed": 43048,
+ "generated_at": "2026-12-16T19:30:33.401332+00:00",
+ "total_indexed": 43364,
  "indexes": [
   {
    "key": "skill",
@@ -20,7 +20,7 @@
     "Subagents",
     "Commands & Hooks"
    ],
-   "generated_at": "2026-12-16T03:51:55.706789+00:00"
+   "generated_at": "2026-12-16T19:04:19.876370+00:00"
   },
   {
    "key": "eval",
@@ -60,7 +60,7 @@
     "Inference Engines",
     "Runners"
    ],
-   "generated_at": "2026-12-16T03:58:25.876692+00:00"
+   "generated_at": "2026-12-16T19:11:19.841919+00:00"
   },
   {
    "key": "prompt",
@@ -76,11 +76,11 @@
    },
    "categories": [
     "Optimization & Tooling",
-    "Prompt Packs",
     "System Prompts",
+    "Prompt Packs",
     "Image & Multimodal"
    ],
-   "generated_at": "2026-12-16T03:59:27.347810+00:00"
+   "generated_at": "2026-12-16T19:12:41.650985+00:00"
   },
   {
    "key": "rag",
@@ -92,7 +92,7 @@
    "count": 220,
    "top": {
     "name": "Graphify-Labs/graphify",
-    "momentum": 87
+    "momentum": 86
    },
    "categories": [
     "Retrieval & Search",
@@ -100,7 +100,7 @@
     "Reranking",
     "RAG Frameworks"
    ],
-   "generated_at": "2026-12-16T04:08:40.565599+00:00"
+   "generated_at": "2026-12-16T19:18:16.100489+00:00"
   },
   {
    "key": "diffusion",
@@ -120,7 +120,7 @@
     "ComfyUI & Nodes",
     "Editing & Control"
    ],
-   "generated_at": "2026-12-16T04:13:40.550906+00:00"
+   "generated_at": "2026-12-16T19:23:17.424288+00:00"
   },
   {
    "key": "voice",
@@ -129,7 +129,7 @@
    "blurb": "Voice & speech AI — text-to-speech, speech recognition, voice cloning, realtime voice agents.",
    "url": "https://voice.kymatalabs.com",
    "accent": "#b6ff2e",
-   "count": 292,
+   "count": 290,
    "top": {
     "name": "debpalash/VoiceStudio",
     "momentum": 87
@@ -140,7 +140,7 @@
     "Voice Cloning & Conversion",
     "Toolkits & Frameworks"
    ],
-   "generated_at": "2026-12-15T06:50:53.325522+00:00"
+   "generated_at": "2026-12-16T04:25:33.686848+00:00"
   },
   {
    "key": "dataset",
@@ -180,7 +180,7 @@
     "Fine-Tuning Tools",
     "Training Frameworks"
    ],
-   "generated_at": "2026-12-16T04:16:39.963097+00:00"
+   "generated_at": "2026-12-16T19:25:34.973090+00:00"
   },
   {
    "key": "gateway",
@@ -200,7 +200,7 @@
     "Self-Hosted Platforms",
     "Observability Gateways"
    ],
-   "generated_at": "2026-12-15T07:33:32.810959+00:00"
+   "generated_at": "2026-12-16T04:43:51.023921+00:00"
   },
   {
    "key": "agent",
@@ -220,7 +220,7 @@
     "Orchestration",
     "Memory & State"
    ],
-   "generated_at": "2026-12-15T07:45:12.122799+00:00"
+   "generated_at": "2026-12-16T04:47:15.611119+00:00"
   },
   {
    "key": "document",
@@ -240,7 +240,7 @@
     "PDF Extraction",
     "VLM & Understanding"
    ],
-   "generated_at": "2026-12-15T07:58:30.543303+00:00"
+   "generated_at": "2026-12-16T04:52:29.850191+00:00"
   },
   {
    "key": "observability",
@@ -260,7 +260,7 @@
     "LLMOps Platforms",
     "Tracing & Spans"
    ],
-   "generated_at": "2026-12-15T08:46:44.954869+00:00"
+   "generated_at": "2026-12-16T05:05:54.778030+00:00"
   },
   {
    "key": "stack",
@@ -273,7 +273,7 @@
    "count": 24,
    "top": {
     "name": "langfuse",
-    "momentum": 95
+    "momentum": 97
    },
    "categories": [
     "Agents",
@@ -281,7 +281,7 @@
     "Vector DB",
     "LLMOps"
    ],
-   "generated_at": "2026-12-15T06:49:06.284502+00:00"
+   "generated_at": "2026-12-16T04:25:15.740398+00:00"
   },
   {
    "key": "model",
@@ -302,7 +302,7 @@
     "Embeddings",
     "Image"
    ],
-   "generated_at": "2026-12-15T07:07:13.439076+00:00"
+   "generated_at": "2026-12-16T04:33:38.865648+00:00"
   },
   {
    "key": "mcp",
@@ -312,9 +312,9 @@
    "url": "https://mcp.kymatalabs.com",
    "accent": "#06b6d4",
    "count_key": "server_count",
-   "count": 39803,
+   "count": 40121,
    "top": {
-    "name": "io.github.quackai-org/q402-mcp",
+    "name": "no.nufel/nufel",
     "momentum": null
    },
    "categories": [
@@ -323,7 +323,7 @@
     "Business Operations",
     "Cloud & Infrastructure"
    ],
-   "generated_at": "2026-12-15T18:10:58.761734+00:00",
+   "generated_at": "2026-12-16T18:44:35.249669+00:00",
    "coverage_note": "Check source coverage on the index; this count is not proof of a complete registry."
   },
   {
@@ -345,7 +345,7 @@
     "Autonomous",
     "Framework"
    ],
-   "generated_at": "2026-12-15T07:06:07.013413+00:00"
+   "generated_at": "2026-12-16T04:33:30.452720+00:00"
   }
  ]
 }
