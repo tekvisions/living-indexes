@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T06:48:53.022503+00:00",
- "total_indexed": 41783,
+ "generated_at": "2026-12-16T04:24:33.125943+00:00",
+ "total_indexed": 43048,
  "indexes": [
   {
    "key": "skill",
@@ -20,7 +20,7 @@
     "Subagents",
     "Commands & Hooks"
    ],
-   "generated_at": "2026-12-15T05:29:39.206994+00:00"
+   "generated_at": "2026-12-16T03:51:55.706789+00:00"
   },
   {
    "key": "eval",
@@ -49,7 +49,7 @@
    "blurb": "Run LLMs on your own hardware — inference engines, runners, quantization.",
    "url": "https://localllm.kymatalabs.com",
    "accent": "#1f5bff",
-   "count": 245,
+   "count": 244,
    "top": {
     "name": "unslothai/unsloth",
     "momentum": 87
@@ -60,7 +60,7 @@
     "Inference Engines",
     "Runners"
    ],
-   "generated_at": "2026-12-15T05:45:05.029652+00:00"
+   "generated_at": "2026-12-16T03:58:25.876692+00:00"
   },
   {
    "key": "prompt",
@@ -80,7 +80,7 @@
     "System Prompts",
     "Image & Multimodal"
    ],
-   "generated_at": "2026-12-15T05:50:26.792544+00:00"
+   "generated_at": "2026-12-16T03:59:27.347810+00:00"
   },
   {
    "key": "rag",
@@ -100,7 +100,7 @@
     "Reranking",
     "RAG Frameworks"
    ],
-   "generated_at": "2026-12-15T06:11:24.420942+00:00"
+   "generated_at": "2026-12-16T04:08:40.565599+00:00"
   },
   {
    "key": "diffusion",
@@ -120,7 +120,7 @@
     "ComfyUI & Nodes",
     "Editing & Control"
    ],
-   "generated_at": "2026-12-15T06:25:58.212646+00:00"
+   "generated_at": "2026-12-16T04:13:40.550906+00:00"
   },
   {
    "key": "voice",
@@ -129,7 +129,7 @@
    "blurb": "Voice & speech AI — text-to-speech, speech recognition, voice cloning, realtime voice agents.",
    "url": "https://voice.kymatalabs.com",
    "accent": "#b6ff2e",
-   "count": 289,
+   "count": 292,
    "top": {
     "name": "debpalash/VoiceStudio",
     "momentum": 87
@@ -140,7 +140,7 @@
     "Voice Cloning & Conversion",
     "Toolkits & Frameworks"
    ],
-   "generated_at": "2026-12-13T01:19:37.143593+00:00"
+   "generated_at": "2026-12-15T06:50:53.325522+00:00"
   },
   {
    "key": "dataset",
@@ -160,7 +160,7 @@
     "Synthetic Data",
     "Augmentation"
    ],
-   "generated_at": "2026-12-14T01:21:24.461243+00:00"
+   "generated_at": "2026-12-15T07:05:01.780161+00:00"
   },
   {
    "key": "finetune",
@@ -180,7 +180,7 @@
     "Fine-Tuning Tools",
     "Training Frameworks"
    ],
-   "generated_at": "2026-12-15T06:32:12.496021+00:00"
+   "generated_at": "2026-12-16T04:16:39.963097+00:00"
   },
   {
    "key": "gateway",
@@ -189,7 +189,7 @@
    "blurb": "LLM gateways, proxies & routers — the routing layer between apps and model providers.",
    "url": "https://gateway.kymatalabs.com",
    "accent": "#2ee6c6",
-   "count": 225,
+   "count": 228,
    "top": {
     "name": "cheaper-inference/OmniRoute",
     "momentum": 87
@@ -200,7 +200,7 @@
     "Self-Hosted Platforms",
     "Observability Gateways"
    ],
-   "generated_at": "2026-12-14T01:47:56.398790+00:00"
+   "generated_at": "2026-12-15T07:33:32.810959+00:00"
   },
   {
    "key": "agent",
@@ -209,7 +209,7 @@
    "blurb": "AI agent frameworks — multi-agent, autonomous agents, orchestration, memory & agent SDKs.",
    "url": "https://agents.kymatalabs.com",
    "accent": "#b07cff",
-   "count": 277,
+   "count": 274,
    "top": {
     "name": "deepseek-ai/deepseek-harness",
     "momentum": 87
@@ -220,7 +220,7 @@
     "Orchestration",
     "Memory & State"
    ],
-   "generated_at": "2026-12-14T02:00:08.530059+00:00"
+   "generated_at": "2026-12-15T07:45:12.122799+00:00"
   },
   {
    "key": "document",
@@ -229,7 +229,7 @@
    "blurb": "Document-AI tooling — OCR, PDF extraction, document parsing, layout, tables & understanding.",
    "url": "https://document.kymatalabs.com",
    "accent": "#4f46e5",
-   "count": 229,
+   "count": 228,
    "top": {
     "name": "opendatalab/MinerU",
     "momentum": 86
@@ -238,9 +238,9 @@
     "Document Parsing",
     "OCR Engines",
     "PDF Extraction",
-    "Layout & Structure"
+    "VLM & Understanding"
    ],
-   "generated_at": "2026-12-14T02:12:24.809284+00:00"
+   "generated_at": "2026-12-15T07:58:30.543303+00:00"
   },
   {
    "key": "observability",
@@ -252,7 +252,7 @@
    "count": 167,
    "top": {
     "name": "langfuse/langfuse",
-    "momentum": 85
+    "momentum": 86
    },
    "categories": [
     "Agent Observability",
@@ -260,7 +260,7 @@
     "LLMOps Platforms",
     "Tracing & Spans"
    ],
-   "generated_at": "2026-12-14T02:32:49.518653+00:00"
+   "generated_at": "2026-12-15T08:46:44.954869+00:00"
   },
   {
    "key": "stack",
@@ -273,7 +273,7 @@
    "count": 24,
    "top": {
     "name": "langfuse",
-    "momentum": 94
+    "momentum": 95
    },
    "categories": [
     "Agents",
@@ -281,7 +281,7 @@
     "Vector DB",
     "LLMOps"
    ],
-   "generated_at": "2026-12-14T01:06:16.238468+00:00"
+   "generated_at": "2026-12-15T06:49:06.284502+00:00"
   },
   {
    "key": "model",
@@ -293,7 +293,7 @@
    "count_key": "model_count",
    "count": 150,
    "top": {
-    "name": "Qwen4-35B-A3B",
+    "name": "DeepSeek-V4.1-Flash-1214",
     "momentum": null
    },
    "categories": [
@@ -302,7 +302,7 @@
     "Embeddings",
     "Image"
    ],
-   "generated_at": "2026-12-14T01:24:37.637585+00:00"
+   "generated_at": "2026-12-15T07:07:13.439076+00:00"
   },
   {
    "key": "mcp",
@@ -312,9 +312,9 @@
    "url": "https://mcp.kymatalabs.com",
    "accent": "#06b6d4",
    "count_key": "server_count",
-   "count": 38539,
+   "count": 39803,
    "top": {
-    "name": "io.github.webxed/deps-watch",
+    "name": "io.github.quackai-org/q402-mcp",
     "momentum": null
    },
    "categories": [
@@ -323,7 +323,7 @@
     "Business Operations",
     "Cloud & Infrastructure"
    ],
-   "generated_at": "2026-12-14T17:31:43.017032+00:00",
+   "generated_at": "2026-12-15T18:10:58.761734+00:00",
    "coverage_note": "Check source coverage on the index; this count is not proof of a complete registry."
   },
   {
@@ -345,7 +345,7 @@
     "Autonomous",
     "Framework"
    ],
-   "generated_at": "2026-12-14T01:22:13.712044+00:00"
+   "generated_at": "2026-12-15T07:06:07.013413+00:00"
   }
  ]
 }
