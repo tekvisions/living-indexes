@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T19:30:33.401332+00:00",
- "total_indexed": 43364,
+ "generated_at": "2026-12-17T15:53:04.068522+00:00",
+ "total_indexed": 43339,
  "indexes": [
   {
    "key": "skill",
@@ -20,7 +20,7 @@
     "Subagents",
     "Commands & Hooks"
    ],
-   "generated_at": "2026-12-16T19:04:19.876370+00:00"
+   "generated_at": "2026-12-17T15:17:14.869368+00:00"
   },
   {
    "key": "eval",
@@ -49,7 +49,7 @@
    "blurb": "Run LLMs on your own hardware — inference engines, runners, quantization.",
    "url": "https://localllm.kymatalabs.com",
    "accent": "#1f5bff",
-   "count": 244,
+   "count": 245,
    "top": {
     "name": "unslothai/unsloth",
     "momentum": 87
@@ -60,7 +60,7 @@
     "Inference Engines",
     "Runners"
    ],
-   "generated_at": "2026-12-16T19:11:19.841919+00:00"
+   "generated_at": "2026-12-17T15:27:20.788621+00:00"
   },
   {
    "key": "prompt",
@@ -72,15 +72,15 @@
    "count": 144,
    "top": {
     "name": "DietrichGebert/ponytail",
-    "momentum": 87
+    "momentum": 86
    },
    "categories": [
     "Optimization & Tooling",
-    "System Prompts",
     "Prompt Packs",
+    "System Prompts",
     "Image & Multimodal"
    ],
-   "generated_at": "2026-12-16T19:12:41.650985+00:00"
+   "generated_at": "2026-12-17T15:28:40.975439+00:00"
   },
   {
    "key": "rag",
@@ -92,7 +92,7 @@
    "count": 220,
    "top": {
     "name": "Graphify-Labs/graphify",
-    "momentum": 86
+    "momentum": 87
    },
    "categories": [
     "Retrieval & Search",
@@ -100,7 +100,7 @@
     "Reranking",
     "RAG Frameworks"
    ],
-   "generated_at": "2026-12-16T19:18:16.100489+00:00"
+   "generated_at": "2026-12-17T15:38:38.949540+00:00"
   },
   {
    "key": "diffusion",
@@ -120,7 +120,7 @@
     "ComfyUI & Nodes",
     "Editing & Control"
    ],
-   "generated_at": "2026-12-16T19:23:17.424288+00:00"
+   "generated_at": "2026-12-17T15:42:42.264627+00:00"
   },
   {
    "key": "voice",
@@ -180,7 +180,7 @@
     "Fine-Tuning Tools",
     "Training Frameworks"
    ],
-   "generated_at": "2026-12-16T19:25:34.973090+00:00"
+   "generated_at": "2026-12-17T15:46:21.425771+00:00"
   },
   {
    "key": "gateway",
@@ -189,7 +189,7 @@
    "blurb": "LLM gateways, proxies & routers — the routing layer between apps and model providers.",
    "url": "https://gateway.kymatalabs.com",
    "accent": "#2ee6c6",
-   "count": 228,
+   "count": 230,
    "top": {
     "name": "cheaper-inference/OmniRoute",
     "momentum": 87
@@ -200,7 +200,7 @@
     "Self-Hosted Platforms",
     "Observability Gateways"
    ],
-   "generated_at": "2026-12-16T04:43:51.023921+00:00"
+   "generated_at": "2026-12-16T19:53:50.147784+00:00"
   },
   {
    "key": "agent",
@@ -209,7 +209,7 @@
    "blurb": "AI agent frameworks — multi-agent, autonomous agents, orchestration, memory & agent SDKs.",
    "url": "https://agents.kymatalabs.com",
    "accent": "#b07cff",
-   "count": 274,
+   "count": 275,
    "top": {
     "name": "deepseek-ai/deepseek-harness",
     "momentum": 87
@@ -220,7 +220,7 @@
     "Orchestration",
     "Memory & State"
    ],
-   "generated_at": "2026-12-16T04:47:15.611119+00:00"
+   "generated_at": "2026-12-16T19:57:38.836511+00:00"
   },
   {
    "key": "document",
@@ -240,7 +240,7 @@
     "PDF Extraction",
     "VLM & Understanding"
    ],
-   "generated_at": "2026-12-16T04:52:29.850191+00:00"
+   "generated_at": "2026-12-16T20:02:54.521641+00:00"
   },
   {
    "key": "observability",
@@ -249,7 +249,7 @@
    "blurb": "LLM & AI observability — tracing, monitoring & cost analytics, online eval, agent observability, ML-drift.",
    "url": "https://observability.kymatalabs.com",
    "accent": "#ffb02e",
-   "count": 167,
+   "count": 165,
    "top": {
     "name": "langfuse/langfuse",
     "momentum": 86
@@ -260,7 +260,7 @@
     "LLMOps Platforms",
     "Tracing & Spans"
    ],
-   "generated_at": "2026-12-16T05:05:54.778030+00:00"
+   "generated_at": "2026-12-16T20:21:03.707231+00:00"
   },
   {
    "key": "stack",
@@ -281,7 +281,7 @@
     "Vector DB",
     "LLMOps"
    ],
-   "generated_at": "2026-12-16T04:25:15.740398+00:00"
+   "generated_at": "2026-12-16T19:31:34.314469+00:00"
   },
   {
    "key": "model",
@@ -302,7 +302,7 @@
     "Embeddings",
     "Image"
    ],
-   "generated_at": "2026-12-16T04:33:38.865648+00:00"
+   "generated_at": "2026-12-16T19:41:06.737800+00:00"
   },
   {
    "key": "mcp",
@@ -312,9 +312,9 @@
    "url": "https://mcp.kymatalabs.com",
    "accent": "#06b6d4",
    "count_key": "server_count",
-   "count": 40121,
+   "count": 40094,
    "top": {
-    "name": "no.nufel/nufel",
+    "name": "io.github.knaisoma/data-olympus",
     "momentum": null
    },
    "categories": [
@@ -323,7 +323,7 @@
     "Business Operations",
     "Cloud & Infrastructure"
    ],
-   "generated_at": "2026-12-16T18:44:35.249669+00:00",
+   "generated_at": "2026-12-16T21:39:21.621661+00:00",
    "coverage_note": "Check source coverage on the index; this count is not proof of a complete registry."
   },
   {
@@ -345,7 +345,7 @@
     "Autonomous",
     "Framework"
    ],
-   "generated_at": "2026-12-16T04:33:30.452720+00:00"
+   "generated_at": "2026-12-16T19:40:33.323198+00:00"
   }
  ]
 }
