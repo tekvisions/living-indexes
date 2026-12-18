@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T15:53:04.068522+00:00",
- "total_indexed": 43339,
+ "generated_at": "2026-12-18T15:50:38.649007+00:00",
+ "total_indexed": 44037,
  "indexes": [
   {
    "key": "skill",
@@ -9,7 +9,7 @@
    "blurb": "Claude Code & AI-agent skills — skills, subagents, slash-commands, hooks.",
    "url": "https://skill.kymatalabs.com",
    "accent": "#b3651f",
-   "count": 281,
+   "count": 280,
    "top": {
     "name": "morluto/rea",
     "momentum": 87
@@ -20,7 +20,7 @@
     "Subagents",
     "Commands & Hooks"
    ],
-   "generated_at": "2026-12-17T15:17:14.869368+00:00"
+   "generated_at": "2026-12-18T15:12:57.833202+00:00"
   },
   {
    "key": "eval",
@@ -60,7 +60,7 @@
     "Inference Engines",
     "Runners"
    ],
-   "generated_at": "2026-12-17T15:27:20.788621+00:00"
+   "generated_at": "2026-12-18T15:27:15.183386+00:00"
   },
   {
    "key": "prompt",
@@ -76,11 +76,11 @@
    },
    "categories": [
     "Optimization & Tooling",
-    "Prompt Packs",
     "System Prompts",
+    "Prompt Packs",
     "Image & Multimodal"
    ],
-   "generated_at": "2026-12-17T15:28:40.975439+00:00"
+   "generated_at": "2026-12-18T15:29:14.671750+00:00"
   },
   {
    "key": "rag",
@@ -100,7 +100,7 @@
     "Reranking",
     "RAG Frameworks"
    ],
-   "generated_at": "2026-12-17T15:38:38.949540+00:00"
+   "generated_at": "2026-12-18T15:37:30.729882+00:00"
   },
   {
    "key": "diffusion",
@@ -109,7 +109,7 @@
    "blurb": "AI image & video generation — diffusion models, ComfyUI nodes, video gen, editing, training.",
    "url": "https://diffusion.kymatalabs.com",
    "accent": "#c77dff",
-   "count": 256,
+   "count": 257,
    "top": {
     "name": "Comfy-Org/ComfyUI",
     "momentum": 87
@@ -120,7 +120,7 @@
     "ComfyUI & Nodes",
     "Editing & Control"
    ],
-   "generated_at": "2026-12-17T15:42:42.264627+00:00"
+   "generated_at": "2026-12-18T15:41:15.064708+00:00"
   },
   {
    "key": "voice",
@@ -131,8 +131,8 @@
    "accent": "#b6ff2e",
    "count": 290,
    "top": {
-    "name": "debpalash/VoiceStudio",
-    "momentum": 87
+    "name": "walidboulanouar/freefall",
+    "momentum": 92
    },
    "categories": [
     "Speech-to-Text",
@@ -140,7 +140,7 @@
     "Voice Cloning & Conversion",
     "Toolkits & Frameworks"
    ],
-   "generated_at": "2026-12-16T04:25:33.686848+00:00"
+   "generated_at": "2026-12-17T15:54:22.234419+00:00"
   },
   {
    "key": "dataset",
@@ -152,7 +152,7 @@
    "count": 253,
    "top": {
     "name": "xiaoyang111222/cn-math-taxonomy",
-    "momentum": 89
+    "momentum": 88
    },
    "categories": [
     "Labeling & Annotation",
@@ -160,7 +160,7 @@
     "Synthetic Data",
     "Augmentation"
    ],
-   "generated_at": "2026-12-15T07:05:01.780161+00:00"
+   "generated_at": "2026-12-17T16:04:36.626352+00:00"
   },
   {
    "key": "finetune",
@@ -175,12 +175,12 @@
     "momentum": 87
    },
    "categories": [
-    "RLHF & Preference",
     "PEFT & LoRA",
+    "RLHF & Preference",
     "Fine-Tuning Tools",
     "Training Frameworks"
    ],
-   "generated_at": "2026-12-17T15:46:21.425771+00:00"
+   "generated_at": "2026-12-18T15:43:51.588037+00:00"
   },
   {
    "key": "gateway",
@@ -189,7 +189,7 @@
    "blurb": "LLM gateways, proxies & routers — the routing layer between apps and model providers.",
    "url": "https://gateway.kymatalabs.com",
    "accent": "#2ee6c6",
-   "count": 230,
+   "count": 229,
    "top": {
     "name": "cheaper-inference/OmniRoute",
     "momentum": 87
@@ -200,7 +200,7 @@
     "Self-Hosted Platforms",
     "Observability Gateways"
    ],
-   "generated_at": "2026-12-16T19:53:50.147784+00:00"
+   "generated_at": "2026-12-17T16:28:35.754702+00:00"
   },
   {
    "key": "agent",
@@ -209,10 +209,10 @@
    "blurb": "AI agent frameworks — multi-agent, autonomous agents, orchestration, memory & agent SDKs.",
    "url": "https://agents.kymatalabs.com",
    "accent": "#b07cff",
-   "count": 275,
+   "count": 276,
    "top": {
-    "name": "deepseek-ai/deepseek-harness",
-    "momentum": 87
+    "name": "walidboulanouar/freefall",
+    "momentum": 89
    },
    "categories": [
     "Agent Frameworks",
@@ -220,7 +220,7 @@
     "Orchestration",
     "Memory & State"
    ],
-   "generated_at": "2026-12-16T19:57:38.836511+00:00"
+   "generated_at": "2026-12-17T16:41:48.891811+00:00"
   },
   {
    "key": "document",
@@ -229,7 +229,7 @@
    "blurb": "Document-AI tooling — OCR, PDF extraction, document parsing, layout, tables & understanding.",
    "url": "https://document.kymatalabs.com",
    "accent": "#4f46e5",
-   "count": 228,
+   "count": 229,
    "top": {
     "name": "opendatalab/MinerU",
     "momentum": 86
@@ -238,9 +238,9 @@
     "Document Parsing",
     "OCR Engines",
     "PDF Extraction",
-    "VLM & Understanding"
+    "Layout & Structure"
    ],
-   "generated_at": "2026-12-16T20:02:54.521641+00:00"
+   "generated_at": "2026-12-17T16:57:45.716925+00:00"
   },
   {
    "key": "observability",
@@ -249,7 +249,7 @@
    "blurb": "LLM & AI observability — tracing, monitoring & cost analytics, online eval, agent observability, ML-drift.",
    "url": "https://observability.kymatalabs.com",
    "accent": "#ffb02e",
-   "count": 165,
+   "count": 166,
    "top": {
     "name": "langfuse/langfuse",
     "momentum": 86
@@ -260,7 +260,7 @@
     "LLMOps Platforms",
     "Tracing & Spans"
    ],
-   "generated_at": "2026-12-16T20:21:03.707231+00:00"
+   "generated_at": "2026-12-17T17:15:49.657791+00:00"
   },
   {
    "key": "stack",
@@ -273,7 +273,7 @@
    "count": 24,
    "top": {
     "name": "langfuse",
-    "momentum": 97
+    "momentum": 96
    },
    "categories": [
     "Agents",
@@ -281,7 +281,7 @@
     "Vector DB",
     "LLMOps"
    ],
-   "generated_at": "2026-12-16T19:31:34.314469+00:00"
+   "generated_at": "2026-12-17T15:53:59.307379+00:00"
   },
   {
    "key": "model",
@@ -302,7 +302,7 @@
     "Embeddings",
     "Image"
    ],
-   "generated_at": "2026-12-16T19:41:06.737800+00:00"
+   "generated_at": "2026-12-17T16:07:19.623252+00:00"
   },
   {
    "key": "mcp",
@@ -312,9 +312,9 @@
    "url": "https://mcp.kymatalabs.com",
    "accent": "#06b6d4",
    "count_key": "server_count",
-   "count": 40094,
+   "count": 40790,
    "top": {
-    "name": "io.github.knaisoma/data-olympus",
+    "name": "studio.makegames/studio",
     "momentum": null
    },
    "categories": [
@@ -323,7 +323,7 @@
     "Business Operations",
     "Cloud & Infrastructure"
    ],
-   "generated_at": "2026-12-16T21:39:21.621661+00:00",
+   "generated_at": "2026-12-17T23:46:11.066709+00:00",
    "coverage_note": "Check source coverage on the index; this count is not proof of a complete registry."
   },
   {
@@ -337,7 +337,7 @@
    "count": 14,
    "top": {
     "name": "crush",
-    "momentum": 100
+    "momentum": 98
    },
    "categories": [
     "CLI",
@@ -345,7 +345,7 @@
     "Autonomous",
     "Framework"
    ],
-   "generated_at": "2026-12-16T19:40:33.323198+00:00"
+   "generated_at": "2026-12-17T16:04:57.453373+00:00"
   }
  ]
 }
