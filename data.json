@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T15:50:38.649007+00:00",
- "total_indexed": 44037,
+ "generated_at": "2026-12-19T15:02:48.025245+00:00",
+ "total_indexed": 44576,
  "indexes": [
   {
    "key": "skill",
@@ -9,7 +9,7 @@
    "blurb": "Claude Code & AI-agent skills — skills, subagents, slash-commands, hooks.",
    "url": "https://skill.kymatalabs.com",
    "accent": "#b3651f",
-   "count": 280,
+   "count": 279,
    "top": {
     "name": "morluto/rea",
     "momentum": 87
@@ -20,7 +20,7 @@
     "Subagents",
     "Commands & Hooks"
    ],
-   "generated_at": "2026-12-18T15:12:57.833202+00:00"
+   "generated_at": "2026-12-19T14:28:47.570463+00:00"
   },
   {
    "key": "eval",
@@ -49,10 +49,10 @@
    "blurb": "Run LLMs on your own hardware — inference engines, runners, quantization.",
    "url": "https://localllm.kymatalabs.com",
    "accent": "#1f5bff",
-   "count": 245,
+   "count": 244,
    "top": {
-    "name": "unslothai/unsloth",
-    "momentum": 87
+    "name": "51bodila/all-uncensored-ai",
+    "momentum": 88
    },
    "categories": [
     "Quantization & Formats",
@@ -60,7 +60,7 @@
     "Inference Engines",
     "Runners"
    ],
-   "generated_at": "2026-12-18T15:27:15.183386+00:00"
+   "generated_at": "2026-12-19T14:45:39.655716+00:00"
   },
   {
    "key": "prompt",
@@ -76,11 +76,11 @@
    },
    "categories": [
     "Optimization & Tooling",
-    "System Prompts",
     "Prompt Packs",
+    "System Prompts",
     "Image & Multimodal"
    ],
-   "generated_at": "2026-12-18T15:29:14.671750+00:00"
+   "generated_at": "2026-12-19T14:48:04.012364+00:00"
   },
   {
    "key": "rag",
@@ -100,7 +100,7 @@
     "Reranking",
     "RAG Frameworks"
    ],
-   "generated_at": "2026-12-18T15:37:30.729882+00:00"
+   "generated_at": "2026-12-19T14:52:51.095922+00:00"
   },
   {
    "key": "diffusion",
@@ -109,7 +109,7 @@
    "blurb": "AI image & video generation — diffusion models, ComfyUI nodes, video gen, editing, training.",
    "url": "https://diffusion.kymatalabs.com",
    "accent": "#c77dff",
-   "count": 257,
+   "count": 255,
    "top": {
     "name": "Comfy-Org/ComfyUI",
     "momentum": 87
@@ -120,7 +120,7 @@
     "ComfyUI & Nodes",
     "Editing & Control"
    ],
-   "generated_at": "2026-12-18T15:41:15.064708+00:00"
+   "generated_at": "2026-12-19T14:55:55.317269+00:00"
   },
   {
    "key": "voice",
@@ -129,10 +129,10 @@
    "blurb": "Voice & speech AI — text-to-speech, speech recognition, voice cloning, realtime voice agents.",
    "url": "https://voice.kymatalabs.com",
    "accent": "#b6ff2e",
-   "count": 290,
+   "count": 291,
    "top": {
     "name": "walidboulanouar/freefall",
-    "momentum": 92
+    "momentum": 93
    },
    "categories": [
     "Speech-to-Text",
@@ -140,7 +140,7 @@
     "Voice Cloning & Conversion",
     "Toolkits & Frameworks"
    ],
-   "generated_at": "2026-12-17T15:54:22.234419+00:00"
+   "generated_at": "2026-12-18T15:51:46.872769+00:00"
   },
   {
    "key": "dataset",
@@ -160,7 +160,7 @@
     "Synthetic Data",
     "Augmentation"
    ],
-   "generated_at": "2026-12-17T16:04:36.626352+00:00"
+   "generated_at": "2026-12-18T15:57:23.812914+00:00"
   },
   {
    "key": "finetune",
@@ -180,7 +180,7 @@
     "Fine-Tuning Tools",
     "Training Frameworks"
    ],
-   "generated_at": "2026-12-18T15:43:51.588037+00:00"
+   "generated_at": "2026-12-19T14:57:28.189287+00:00"
   },
   {
    "key": "gateway",
@@ -200,7 +200,7 @@
     "Self-Hosted Platforms",
     "Observability Gateways"
    ],
-   "generated_at": "2026-12-17T16:28:35.754702+00:00"
+   "generated_at": "2026-12-18T16:10:28.717964+00:00"
   },
   {
    "key": "agent",
@@ -220,7 +220,7 @@
     "Orchestration",
     "Memory & State"
    ],
-   "generated_at": "2026-12-17T16:41:48.891811+00:00"
+   "generated_at": "2026-12-18T16:22:15.606105+00:00"
   },
   {
    "key": "document",
@@ -232,7 +232,7 @@
    "count": 229,
    "top": {
     "name": "opendatalab/MinerU",
-    "momentum": 86
+    "momentum": 87
    },
    "categories": [
     "Document Parsing",
@@ -240,7 +240,7 @@
     "PDF Extraction",
     "Layout & Structure"
    ],
-   "generated_at": "2026-12-17T16:57:45.716925+00:00"
+   "generated_at": "2026-12-18T16:30:25.766830+00:00"
   },
   {
    "key": "observability",
@@ -249,7 +249,7 @@
    "blurb": "LLM & AI observability — tracing, monitoring & cost analytics, online eval, agent observability, ML-drift.",
    "url": "https://observability.kymatalabs.com",
    "accent": "#ffb02e",
-   "count": 166,
+   "count": 164,
    "top": {
     "name": "langfuse/langfuse",
     "momentum": 86
@@ -260,7 +260,7 @@
     "LLMOps Platforms",
     "Tracing & Spans"
    ],
-   "generated_at": "2026-12-17T17:15:49.657791+00:00"
+   "generated_at": "2026-12-18T16:50:57.897948+00:00"
   },
   {
    "key": "stack",
@@ -281,7 +281,7 @@
     "Vector DB",
     "LLMOps"
    ],
-   "generated_at": "2026-12-17T15:53:59.307379+00:00"
+   "generated_at": "2026-12-18T15:51:31.130920+00:00"
   },
   {
    "key": "model",
@@ -302,7 +302,7 @@
     "Embeddings",
     "Image"
    ],
-   "generated_at": "2026-12-17T16:07:19.623252+00:00"
+   "generated_at": "2026-12-18T15:57:54.316691+00:00"
   },
   {
    "key": "mcp",
@@ -312,9 +312,9 @@
    "url": "https://mcp.kymatalabs.com",
    "accent": "#06b6d4",
    "count_key": "server_count",
-   "count": 40790,
+   "count": 41334,
    "top": {
-    "name": "studio.makegames/studio",
+    "name": "io.github.rhsiun/xqc-mode",
     "momentum": null
    },
    "categories": [
@@ -323,7 +323,7 @@
     "Business Operations",
     "Cloud & Infrastructure"
    ],
-   "generated_at": "2026-12-17T23:46:11.066709+00:00",
+   "generated_at": "2026-12-18T19:47:44.873492+00:00",
    "coverage_note": "Check source coverage on the index; this count is not proof of a complete registry."
   },
   {
@@ -337,7 +337,7 @@
    "count": 14,
    "top": {
     "name": "crush",
-    "momentum": 98
+    "momentum": 99
    },
    "categories": [
     "CLI",
@@ -345,7 +345,7 @@
     "Autonomous",
     "Framework"
    ],
-   "generated_at": "2026-12-17T16:04:57.453373+00:00"
+   "generated_at": "2026-12-18T15:58:20.503271+00:00"
   }
  ]
 }
