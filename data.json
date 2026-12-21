@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T15:19:30.996244+00:00",
- "total_indexed": 45032,
+ "generated_at": "2026-12-21T19:12:04.763644+00:00",
+ "total_indexed": 44697,
  "indexes": [
   {
    "key": "skill",
@@ -9,18 +9,18 @@
    "blurb": "Claude Code & AI-agent skills — skills, subagents, slash-commands, hooks.",
    "url": "https://skill.kymatalabs.com",
    "accent": "#b3651f",
-   "count": 280,
+   "count": 279,
    "top": {
     "name": "morluto/rea",
     "momentum": 87
    },
    "categories": [
-    "Collections",
     "MCP & Tools",
+    "Collections",
     "Subagents",
     "Commands & Hooks"
    ],
-   "generated_at": "2026-12-20T14:44:02.424361+00:00"
+   "generated_at": "2026-12-21T18:06:14.373109+00:00"
   },
   {
    "key": "eval",
@@ -49,7 +49,7 @@
    "blurb": "Run LLMs on your own hardware — inference engines, runners, quantization.",
    "url": "https://localllm.kymatalabs.com",
    "accent": "#1f5bff",
-   "count": 244,
+   "count": 245,
    "top": {
     "name": "unslothai/unsloth",
     "momentum": 87
@@ -60,7 +60,7 @@
     "Inference Engines",
     "Runners"
    ],
-   "generated_at": "2026-12-20T14:55:08.420443+00:00"
+   "generated_at": "2026-12-21T18:17:16.161992+00:00"
   },
   {
    "key": "prompt",
@@ -76,11 +76,11 @@
    },
    "categories": [
     "Optimization & Tooling",
-    "System Prompts",
     "Prompt Packs",
+    "System Prompts",
     "Image & Multimodal"
    ],
-   "generated_at": "2026-12-20T14:57:04.494894+00:00"
+   "generated_at": "2026-12-21T18:21:10.242498+00:00"
   },
   {
    "key": "rag",
@@ -100,7 +100,7 @@
     "Reranking",
     "RAG Frameworks"
    ],
-   "generated_at": "2026-12-20T15:04:04.125948+00:00"
+   "generated_at": "2026-12-21T18:39:56.763820+00:00"
   },
   {
    "key": "diffusion",
@@ -109,7 +109,7 @@
    "blurb": "AI image & video generation — diffusion models, ComfyUI nodes, video gen, editing, training.",
    "url": "https://diffusion.kymatalabs.com",
    "accent": "#c77dff",
-   "count": 255,
+   "count": 253,
    "top": {
     "name": "Comfy-Org/ComfyUI",
     "momentum": 87
@@ -120,7 +120,7 @@
     "ComfyUI & Nodes",
     "Editing & Control"
    ],
-   "generated_at": "2026-12-20T15:10:17.464441+00:00"
+   "generated_at": "2026-12-21T18:47:49.244063+00:00"
   },
   {
    "key": "voice",
@@ -129,7 +129,7 @@
    "blurb": "Voice & speech AI — text-to-speech, speech recognition, voice cloning, realtime voice agents.",
    "url": "https://voice.kymatalabs.com",
    "accent": "#b6ff2e",
-   "count": 290,
+   "count": 289,
    "top": {
     "name": "walidboulanouar/freefall",
     "momentum": 93
@@ -140,7 +140,7 @@
     "Voice Cloning & Conversion",
     "Toolkits & Frameworks"
    ],
-   "generated_at": "2026-12-19T15:04:18.617611+00:00"
+   "generated_at": "2026-12-20T15:20:12.402402+00:00"
   },
   {
    "key": "dataset",
@@ -160,7 +160,7 @@
     "Synthetic Data",
     "Augmentation"
    ],
-   "generated_at": "2026-12-19T15:11:58.250770+00:00"
+   "generated_at": "2026-12-20T15:27:21.518367+00:00"
   },
   {
    "key": "finetune",
@@ -169,7 +169,7 @@
    "blurb": "Make your own model — fine-tuning frameworks, PEFT/LoRA, RLHF/DPO, training data.",
    "url": "https://finetune.kymatalabs.com",
    "accent": "#ff6a00",
-   "count": 186,
+   "count": 185,
    "top": {
     "name": "unslothai/unsloth",
     "momentum": 87
@@ -180,7 +180,7 @@
     "Fine-Tuning Tools",
     "Training Frameworks"
    ],
-   "generated_at": "2026-12-20T15:12:57.347199+00:00"
+   "generated_at": "2026-12-21T18:53:19.115329+00:00"
   },
   {
    "key": "gateway",
@@ -189,7 +189,7 @@
    "blurb": "LLM gateways, proxies & routers — the routing layer between apps and model providers.",
    "url": "https://gateway.kymatalabs.com",
    "accent": "#2ee6c6",
-   "count": 228,
+   "count": 230,
    "top": {
     "name": "cheaper-inference/OmniRoute",
     "momentum": 87
@@ -200,7 +200,7 @@
     "Self-Hosted Platforms",
     "Observability Gateways"
    ],
-   "generated_at": "2026-12-19T15:26:53.482310+00:00"
+   "generated_at": "2026-12-20T15:39:35.219119+00:00"
   },
   {
    "key": "agent",
@@ -220,7 +220,7 @@
     "Orchestration",
     "Memory & State"
    ],
-   "generated_at": "2026-12-19T15:30:21.912853+00:00"
+   "generated_at": "2026-12-20T15:43:23.398378+00:00"
   },
   {
    "key": "document",
@@ -240,7 +240,7 @@
     "PDF Extraction",
     "Layout & Structure"
    ],
-   "generated_at": "2026-12-19T15:36:53.444455+00:00"
+   "generated_at": "2026-12-20T15:51:49.370036+00:00"
   },
   {
    "key": "observability",
@@ -249,7 +249,7 @@
    "blurb": "LLM & AI observability — tracing, monitoring & cost analytics, online eval, agent observability, ML-drift.",
    "url": "https://observability.kymatalabs.com",
    "accent": "#ffb02e",
-   "count": 165,
+   "count": 164,
    "top": {
     "name": "langfuse/langfuse",
     "momentum": 86
@@ -260,7 +260,7 @@
     "Monitoring & Analytics",
     "Tracing & Spans"
    ],
-   "generated_at": "2026-12-19T15:57:33.971350+00:00"
+   "generated_at": "2026-12-20T16:14:33.227450+00:00"
   },
   {
    "key": "stack",
@@ -273,7 +273,7 @@
    "count": 24,
    "top": {
     "name": "langfuse",
-    "momentum": 96
+    "momentum": 95
    },
    "categories": [
     "Agents",
@@ -281,7 +281,7 @@
     "Vector DB",
     "LLMOps"
    ],
-   "generated_at": "2026-12-19T15:03:58.612740+00:00"
+   "generated_at": "2026-12-20T15:19:15.724018+00:00"
   },
   {
    "key": "model",
@@ -302,7 +302,7 @@
     "Embeddings",
     "Image"
    ],
-   "generated_at": "2026-12-19T15:13:25.487442+00:00"
+   "generated_at": "2026-12-20T15:27:43.588830+00:00"
   },
   {
    "key": "mcp",
@@ -312,9 +312,9 @@
    "url": "https://mcp.kymatalabs.com",
    "accent": "#06b6d4",
    "count_key": "server_count",
-   "count": 41792,
+   "count": 41460,
    "top": {
-    "name": "io.github.Ceneka/sshya",
+    "name": "io.github.YawLabs/mcp",
     "momentum": null
    },
    "categories": [
@@ -323,7 +323,7 @@
     "Business Operations",
     "Cloud & Infrastructure"
    ],
-   "generated_at": "2026-12-19T21:11:47+00:00",
+   "generated_at": "2026-12-20T20:03:20+00:00",
    "coverage_note": "Check source coverage on the index; this count is not proof of a complete registry."
   },
   {
@@ -345,7 +345,7 @@
     "Autonomous",
     "Framework"
    ],
-   "generated_at": "2026-12-19T15:13:08.837177+00:00"
+   "generated_at": "2026-12-20T15:27:47.581775+00:00"
   }
  ]
 }
