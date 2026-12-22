@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T19:12:04.763644+00:00",
- "total_indexed": 44697,
+ "generated_at": "2026-12-22T16:57:14.508396+00:00",
+ "total_indexed": 45599,
  "indexes": [
   {
    "key": "skill",
@@ -9,7 +9,7 @@
    "blurb": "Claude Code & AI-agent skills — skills, subagents, slash-commands, hooks.",
    "url": "https://skill.kymatalabs.com",
    "accent": "#b3651f",
-   "count": 279,
+   "count": 278,
    "top": {
     "name": "morluto/rea",
     "momentum": 87
@@ -20,7 +20,7 @@
     "Subagents",
     "Commands & Hooks"
    ],
-   "generated_at": "2026-12-21T18:06:14.373109+00:00"
+   "generated_at": "2026-12-22T16:03:06.927308+00:00"
   },
   {
    "key": "eval",
@@ -49,7 +49,7 @@
    "blurb": "Run LLMs on your own hardware — inference engines, runners, quantization.",
    "url": "https://localllm.kymatalabs.com",
    "accent": "#1f5bff",
-   "count": 245,
+   "count": 246,
    "top": {
     "name": "unslothai/unsloth",
     "momentum": 87
@@ -60,7 +60,7 @@
     "Inference Engines",
     "Runners"
    ],
-   "generated_at": "2026-12-21T18:17:16.161992+00:00"
+   "generated_at": "2026-12-22T16:15:48.857990+00:00"
   },
   {
    "key": "prompt",
@@ -80,7 +80,7 @@
     "System Prompts",
     "Image & Multimodal"
    ],
-   "generated_at": "2026-12-21T18:21:10.242498+00:00"
+   "generated_at": "2026-12-22T16:18:13.618488+00:00"
   },
   {
    "key": "rag",
@@ -100,7 +100,7 @@
     "Reranking",
     "RAG Frameworks"
    ],
-   "generated_at": "2026-12-21T18:39:56.763820+00:00"
+   "generated_at": "2026-12-22T16:30:05.234370+00:00"
   },
   {
    "key": "diffusion",
@@ -120,7 +120,7 @@
     "ComfyUI & Nodes",
     "Editing & Control"
    ],
-   "generated_at": "2026-12-21T18:47:49.244063+00:00"
+   "generated_at": "2026-12-22T16:35:48.088674+00:00"
   },
   {
    "key": "voice",
@@ -129,7 +129,7 @@
    "blurb": "Voice & speech AI — text-to-speech, speech recognition, voice cloning, realtime voice agents.",
    "url": "https://voice.kymatalabs.com",
    "accent": "#b6ff2e",
-   "count": 289,
+   "count": 288,
    "top": {
     "name": "walidboulanouar/freefall",
     "momentum": 93
@@ -140,7 +140,7 @@
     "Voice Cloning & Conversion",
     "Toolkits & Frameworks"
    ],
-   "generated_at": "2026-12-20T15:20:12.402402+00:00"
+   "generated_at": "2026-12-21T19:14:51.634571+00:00"
   },
   {
    "key": "dataset",
@@ -160,7 +160,7 @@
     "Synthetic Data",
     "Augmentation"
    ],
-   "generated_at": "2026-12-20T15:27:21.518367+00:00"
+   "generated_at": "2026-12-21T19:28:40.154175+00:00"
   },
   {
    "key": "finetune",
@@ -169,7 +169,7 @@
    "blurb": "Make your own model — fine-tuning frameworks, PEFT/LoRA, RLHF/DPO, training data.",
    "url": "https://finetune.kymatalabs.com",
    "accent": "#ff6a00",
-   "count": 185,
+   "count": 184,
    "top": {
     "name": "unslothai/unsloth",
     "momentum": 87
@@ -180,7 +180,7 @@
     "Fine-Tuning Tools",
     "Training Frameworks"
    ],
-   "generated_at": "2026-12-21T18:53:19.115329+00:00"
+   "generated_at": "2026-12-22T16:41:14.539777+00:00"
   },
   {
    "key": "gateway",
@@ -200,7 +200,7 @@
     "Self-Hosted Platforms",
     "Observability Gateways"
    ],
-   "generated_at": "2026-12-20T15:39:35.219119+00:00"
+   "generated_at": "2026-12-21T19:46:52.714937+00:00"
   },
   {
    "key": "agent",
@@ -220,7 +220,7 @@
     "Orchestration",
     "Memory & State"
    ],
-   "generated_at": "2026-12-20T15:43:23.398378+00:00"
+   "generated_at": "2026-12-21T19:51:41.823417+00:00"
   },
   {
    "key": "document",
@@ -229,10 +229,10 @@
    "blurb": "Document-AI tooling — OCR, PDF extraction, document parsing, layout, tables & understanding.",
    "url": "https://document.kymatalabs.com",
    "accent": "#4f46e5",
-   "count": 229,
+   "count": 232,
    "top": {
     "name": "opendatalab/MinerU",
-    "momentum": 87
+    "momentum": 86
    },
    "categories": [
     "Document Parsing",
@@ -240,7 +240,7 @@
     "PDF Extraction",
     "Layout & Structure"
    ],
-   "generated_at": "2026-12-20T15:51:49.370036+00:00"
+   "generated_at": "2026-12-21T19:57:56.014491+00:00"
   },
   {
    "key": "observability",
@@ -249,18 +249,18 @@
    "blurb": "LLM & AI observability — tracing, monitoring & cost analytics, online eval, agent observability, ML-drift.",
    "url": "https://observability.kymatalabs.com",
    "accent": "#ffb02e",
-   "count": 164,
+   "count": 165,
    "top": {
     "name": "langfuse/langfuse",
     "momentum": 86
    },
    "categories": [
     "Agent Observability",
-    "LLMOps Platforms",
     "Monitoring & Analytics",
+    "LLMOps Platforms",
     "Tracing & Spans"
    ],
-   "generated_at": "2026-12-20T16:14:33.227450+00:00"
+   "generated_at": "2026-12-21T20:20:04.430017+00:00"
   },
   {
    "key": "stack",
@@ -272,8 +272,8 @@
    "count_key": "repo_count",
    "count": 24,
    "top": {
-    "name": "langfuse",
-    "momentum": 95
+    "name": "qdrant",
+    "momentum": 100
    },
    "categories": [
     "Agents",
@@ -281,7 +281,7 @@
     "Vector DB",
     "LLMOps"
    ],
-   "generated_at": "2026-12-20T15:19:15.724018+00:00"
+   "generated_at": "2026-12-21T19:11:46.847422+00:00"
   },
   {
    "key": "model",
@@ -302,7 +302,7 @@
     "Embeddings",
     "Image"
    ],
-   "generated_at": "2026-12-20T15:27:43.588830+00:00"
+   "generated_at": "2026-12-21T19:32:47.958326+00:00"
   },
   {
    "key": "mcp",
@@ -312,9 +312,9 @@
    "url": "https://mcp.kymatalabs.com",
    "accent": "#06b6d4",
    "count_key": "server_count",
-   "count": 41460,
+   "count": 42360,
    "top": {
-    "name": "io.github.YawLabs/mcp",
+    "name": "dev.mayleaf/carpetquote",
     "momentum": null
    },
    "categories": [
@@ -323,7 +323,7 @@
     "Business Operations",
     "Cloud & Infrastructure"
    ],
-   "generated_at": "2026-12-20T20:03:20+00:00",
+   "generated_at": "2026-12-21T19:22:45+00:00",
    "coverage_note": "Check source coverage on the index; this count is not proof of a complete registry."
   },
   {
@@ -345,7 +345,7 @@
     "Autonomous",
     "Framework"
    ],
-   "generated_at": "2026-12-20T15:27:47.581775+00:00"
+   "generated_at": "2026-12-21T19:29:45.007694+00:00"
   }
  ]
 }
