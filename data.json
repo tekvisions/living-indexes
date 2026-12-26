@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T16:40:49.705013+00:00",
- "total_indexed": 46284,
+ "generated_at": "2026-12-26T15:45:22.575192+00:00",
+ "total_indexed": 46481,
  "indexes": [
   {
    "key": "skill",
@@ -20,7 +20,7 @@
     "Subagents",
     "Commands & Hooks"
    ],
-   "generated_at": "2026-12-25T15:54:55.502629+00:00"
+   "generated_at": "2026-12-26T15:05:13.339798+00:00"
   },
   {
    "key": "eval",
@@ -49,7 +49,7 @@
    "blurb": "Run LLMs on your own hardware — inference engines, runners, quantization.",
    "url": "https://localllm.kymatalabs.com",
    "accent": "#1f5bff",
-   "count": 247,
+   "count": 244,
    "top": {
     "name": "unslothai/unsloth",
     "momentum": 87
@@ -60,7 +60,7 @@
     "Inference Engines",
     "Runners"
    ],
-   "generated_at": "2026-12-25T16:01:53.967799+00:00"
+   "generated_at": "2026-12-26T15:22:37.451318+00:00"
   },
   {
    "key": "prompt",
@@ -80,7 +80,7 @@
     "System Prompts",
     "Image & Multimodal"
    ],
-   "generated_at": "2026-12-25T16:04:10.585160+00:00"
+   "generated_at": "2026-12-26T15:24:15.831492+00:00"
   },
   {
    "key": "rag",
@@ -100,7 +100,7 @@
     "Reranking",
     "RAG Frameworks"
    ],
-   "generated_at": "2026-12-25T16:16:39.171527+00:00"
+   "generated_at": "2026-12-26T15:32:18.291451+00:00"
   },
   {
    "key": "diffusion",
@@ -120,7 +120,7 @@
     "ComfyUI & Nodes",
     "Editing & Control"
    ],
-   "generated_at": "2026-12-25T16:24:16.712374+00:00"
+   "generated_at": "2026-12-26T15:36:52.961246+00:00"
   },
   {
    "key": "voice",
@@ -129,7 +129,7 @@
    "blurb": "Voice & speech AI — text-to-speech, speech recognition, voice cloning, realtime voice agents.",
    "url": "https://voice.kymatalabs.com",
    "accent": "#b6ff2e",
-   "count": 289,
+   "count": 288,
    "top": {
     "name": "walidboulanouar/freefall",
     "momentum": 94
@@ -140,7 +140,7 @@
     "Voice Cloning & Conversion",
     "Toolkits & Frameworks"
    ],
-   "generated_at": "2026-12-24T16:38:53.086813+00:00"
+   "generated_at": "2026-12-25T16:42:22.262696+00:00"
   },
   {
    "key": "dataset",
@@ -151,8 +151,8 @@
    "accent": "#d23a1e",
    "count": 253,
    "top": {
-    "name": "xiaoyang111222/cn-math-taxonomy",
-    "momentum": 88
+    "name": "HumanSignal/label-studio",
+    "momentum": 87
    },
    "categories": [
     "Labeling & Annotation",
@@ -160,7 +160,7 @@
     "Synthetic Data",
     "Augmentation"
    ],
-   "generated_at": "2026-12-24T16:51:58.140498+00:00"
+   "generated_at": "2026-12-25T16:52:02.033313+00:00"
   },
   {
    "key": "finetune",
@@ -180,7 +180,7 @@
     "Fine-Tuning Tools",
     "Training Frameworks"
    ],
-   "generated_at": "2026-12-25T16:30:44.788855+00:00"
+   "generated_at": "2026-12-26T15:39:43.670585+00:00"
   },
   {
    "key": "gateway",
@@ -189,7 +189,7 @@
    "blurb": "LLM gateways, proxies & routers — the routing layer between apps and model providers.",
    "url": "https://gateway.kymatalabs.com",
    "accent": "#2ee6c6",
-   "count": 230,
+   "count": 232,
    "top": {
     "name": "cheaper-inference/OmniRoute",
     "momentum": 87
@@ -200,7 +200,7 @@
     "Self-Hosted Platforms",
     "Observability Gateways"
    ],
-   "generated_at": "2026-12-24T17:12:33.711264+00:00"
+   "generated_at": "2026-12-25T17:12:23.464036+00:00"
   },
   {
    "key": "agent",
@@ -220,7 +220,7 @@
     "Orchestration",
     "Memory & State"
    ],
-   "generated_at": "2026-12-24T17:20:21.227863+00:00"
+   "generated_at": "2026-12-25T17:16:01.618870+00:00"
   },
   {
    "key": "document",
@@ -229,7 +229,7 @@
    "blurb": "Document-AI tooling — OCR, PDF extraction, document parsing, layout, tables & understanding.",
    "url": "https://document.kymatalabs.com",
    "accent": "#4f46e5",
-   "count": 230,
+   "count": 231,
    "top": {
     "name": "opendatalab/MinerU",
     "momentum": 86
@@ -240,7 +240,7 @@
     "PDF Extraction",
     "Layout & Structure"
    ],
-   "generated_at": "2026-12-24T17:27:44.150251+00:00"
+   "generated_at": "2026-12-25T17:24:26.267258+00:00"
   },
   {
    "key": "observability",
@@ -257,10 +257,10 @@
    "categories": [
     "Agent Observability",
     "Monitoring & Analytics",
-    "LLMOps Platforms",
-    "Tracing & Spans"
+    "Tracing & Spans",
+    "LLMOps Platforms"
    ],
-   "generated_at": "2026-12-24T18:31:57.747974+00:00"
+   "generated_at": "2026-12-25T17:51:28.768155+00:00"
   },
   {
    "key": "stack",
@@ -281,7 +281,7 @@
     "Vector DB",
     "LLMOps"
    ],
-   "generated_at": "2026-12-24T16:38:09.549097+00:00"
+   "generated_at": "2026-12-25T16:41:31.882830+00:00"
   },
   {
    "key": "model",
@@ -293,7 +293,7 @@
    "count_key": "model_count",
    "count": 150,
    "top": {
-    "name": "NemoChonk-Nano-95B-A7B-Preview",
+    "name": "Muse-Glimmer-1.5-30B",
     "momentum": null
    },
    "categories": [
@@ -302,7 +302,7 @@
     "Embeddings",
     "Image"
    ],
-   "generated_at": "2026-12-24T16:52:44.869164+00:00"
+   "generated_at": "2026-12-25T16:53:30.542876+00:00"
   },
   {
    "key": "mcp",
@@ -312,9 +312,9 @@
    "url": "https://mcp.kymatalabs.com",
    "accent": "#06b6d4",
    "count_key": "server_count",
-   "count": 43042,
+   "count": 43240,
    "top": {
-    "name": "com.1of10/mcp",
+    "name": "com.generect/generect-mcp",
     "momentum": null
    },
    "categories": [
@@ -323,7 +323,7 @@
     "Business Operations",
     "Cloud & Infrastructure"
    ],
-   "generated_at": "2026-12-25T01:12:59+00:00",
+   "generated_at": "2026-12-25T16:47:58+00:00",
    "coverage_note": "Check source coverage on the index; this count is not proof of a complete registry."
   },
   {
@@ -345,7 +345,7 @@
     "Autonomous",
     "Framework"
    ],
-   "generated_at": "2026-12-24T16:52:34.794788+00:00"
+   "generated_at": "2026-12-25T16:52:55.175184+00:00"
   }
  ]
 }
