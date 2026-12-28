@@ -2,7 +2,7 @@
 
 > The Living Indexes: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-27T16:21:03.708272+00:00
+Snapshot collected: 2026-12-28T20:09:27.168612+00:00
 Current catalog records: 17
 
 ## Sources and interpretation
