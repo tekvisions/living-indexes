@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T17:20:30.922808+00:00",
- "total_indexed": 47800,
+ "generated_at": "2027-01-01T17:35:17.871824+00:00",
+ "total_indexed": 47798,
  "indexes": [
   {
    "key": "skill",
@@ -60,7 +60,7 @@
     "Inference Engines",
     "Runners"
    ],
-   "generated_at": "2026-12-31T16:49:50.277569+00:00"
+   "generated_at": "2027-01-01T16:57:40.892200+00:00"
   },
   {
    "key": "prompt",
@@ -80,7 +80,7 @@
     "Prompt Packs",
     "Image & Multimodal"
    ],
-   "generated_at": "2026-12-31T16:52:26.949772+00:00"
+   "generated_at": "2027-01-01T16:58:58.406785+00:00"
   },
   {
    "key": "rag",
@@ -100,7 +100,7 @@
     "Reranking",
     "RAG Frameworks"
    ],
-   "generated_at": "2026-12-31T16:59:21.235650+00:00"
+   "generated_at": "2027-01-01T17:07:56.041744+00:00"
   },
   {
    "key": "diffusion",
@@ -120,7 +120,7 @@
     "ComfyUI & Nodes",
     "Diffusion Frameworks"
    ],
-   "generated_at": "2026-12-31T17:04:11.226771+00:00"
+   "generated_at": "2027-01-01T17:14:27.848561+00:00"
   },
   {
    "key": "voice",
@@ -140,7 +140,7 @@
     "Voice Cloning & Conversion",
     "Toolkits & Frameworks"
    ],
-   "generated_at": "2026-12-30T17:10:01.045595+00:00"
+   "generated_at": "2026-12-31T17:23:02.484891+00:00"
   },
   {
    "key": "dataset",
@@ -160,7 +160,7 @@
     "Synthetic Data",
     "Augmentation"
    ],
-   "generated_at": "2026-12-30T17:18:28.756963+00:00"
+   "generated_at": "2026-12-31T17:31:15.636933+00:00"
   },
   {
    "key": "finetune",
@@ -180,7 +180,7 @@
     "Fine-Tuning Tools",
     "Training Frameworks"
    ],
-   "generated_at": "2026-12-31T17:08:02.871925+00:00"
+   "generated_at": "2027-01-01T17:19:09.577725+00:00"
   },
   {
    "key": "gateway",
@@ -189,7 +189,7 @@
    "blurb": "LLM gateways, proxies & routers — the routing layer between apps and model providers.",
    "url": "https://gateway.kymatalabs.com",
    "accent": "#2ee6c6",
-   "count": 228,
+   "count": 229,
    "top": {
     "name": "cheaper-inference/OmniRoute",
     "momentum": 87
@@ -200,7 +200,7 @@
     "Self-Hosted Platforms",
     "Observability Gateways"
    ],
-   "generated_at": "2026-12-30T17:37:55.315316+00:00"
+   "generated_at": "2026-12-31T17:50:54.330548+00:00"
   },
   {
    "key": "agent",
@@ -209,7 +209,7 @@
    "blurb": "AI agent frameworks — multi-agent, autonomous agents, orchestration, memory & agent SDKs.",
    "url": "https://agents.kymatalabs.com",
    "accent": "#b07cff",
-   "count": 269,
+   "count": 265,
    "top": {
     "name": "walidboulanouar/freefall",
     "momentum": 90
@@ -220,7 +220,7 @@
     "Orchestration",
     "Memory & State"
    ],
-   "generated_at": "2026-12-30T17:46:17.574483+00:00"
+   "generated_at": "2026-12-31T17:57:48.704712+00:00"
   },
   {
    "key": "document",
@@ -249,7 +249,7 @@
    "blurb": "LLM & AI observability — tracing, monitoring & cost analytics, online eval, agent observability, ML-drift.",
    "url": "https://observability.kymatalabs.com",
    "accent": "#ffb02e",
-   "count": 162,
+   "count": 163,
    "top": {
     "name": "langfuse/langfuse",
     "momentum": 86
@@ -260,7 +260,7 @@
     "LLMOps Platforms",
     "Tracing & Spans"
    ],
-   "generated_at": "2026-12-30T18:33:55.790013+00:00"
+   "generated_at": "2026-12-31T18:53:37.772685+00:00"
   },
   {
    "key": "stack",
@@ -272,8 +272,8 @@
    "count_key": "repo_count",
    "count": 24,
    "top": {
-    "name": "qdrant",
-    "momentum": 100
+    "name": "pydantic-ai",
+    "momentum": 96
    },
    "categories": [
     "Agents",
@@ -281,7 +281,7 @@
     "Vector DB",
     "LLMOps"
    ],
-   "generated_at": "2026-12-30T17:08:21.920668+00:00"
+   "generated_at": "2026-12-31T17:20:59.923955+00:00"
   },
   {
    "key": "model",
@@ -302,7 +302,7 @@
     "Image",
     "Multimodal"
    ],
-   "generated_at": "2026-12-30T17:19:51.330233+00:00"
+   "generated_at": "2026-12-31T17:32:52.145867+00:00"
   },
   {
    "key": "mcp",
@@ -345,7 +345,7 @@
     "Autonomous",
     "Framework"
    ],
-   "generated_at": "2026-12-30T17:19:24.873312+00:00"
+   "generated_at": "2026-12-31T17:31:54.153374+00:00"
   }
  ]
 }
