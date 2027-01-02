@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T17:35:17.871824+00:00",
- "total_indexed": 47798,
+ "generated_at": "2027-01-02T16:25:03.966783+00:00",
+ "total_indexed": 47801,
  "indexes": [
   {
    "key": "skill",
@@ -49,7 +49,7 @@
    "blurb": "Run LLMs on your own hardware — inference engines, runners, quantization.",
    "url": "https://localllm.kymatalabs.com",
    "accent": "#1f5bff",
-   "count": 244,
+   "count": 245,
    "top": {
     "name": "unslothai/unsloth",
     "momentum": 87
@@ -60,7 +60,7 @@
     "Inference Engines",
     "Runners"
    ],
-   "generated_at": "2027-01-01T16:57:40.892200+00:00"
+   "generated_at": "2027-01-02T15:54:28.733228+00:00"
   },
   {
    "key": "prompt",
@@ -72,15 +72,15 @@
    "count": 144,
    "top": {
     "name": "f/prompts.chat",
-    "momentum": 86
+    "momentum": 85
    },
    "categories": [
     "Optimization & Tooling",
-    "System Prompts",
     "Prompt Packs",
+    "System Prompts",
     "Image & Multimodal"
    ],
-   "generated_at": "2027-01-01T16:58:58.406785+00:00"
+   "generated_at": "2027-01-02T15:55:02.811040+00:00"
   },
   {
    "key": "rag",
@@ -100,7 +100,7 @@
     "Reranking",
     "RAG Frameworks"
    ],
-   "generated_at": "2027-01-01T17:07:56.041744+00:00"
+   "generated_at": "2027-01-02T15:59:20.522566+00:00"
   },
   {
    "key": "diffusion",
@@ -109,7 +109,7 @@
    "blurb": "AI image & video generation — diffusion models, ComfyUI nodes, video gen, editing, training.",
    "url": "https://diffusion.kymatalabs.com",
    "accent": "#c77dff",
-   "count": 251,
+   "count": 252,
    "top": {
     "name": "Comfy-Org/ComfyUI",
     "momentum": 87
@@ -120,7 +120,7 @@
     "ComfyUI & Nodes",
     "Diffusion Frameworks"
    ],
-   "generated_at": "2027-01-01T17:14:27.848561+00:00"
+   "generated_at": "2027-01-02T16:04:27.930030+00:00"
   },
   {
    "key": "voice",
@@ -180,7 +180,7 @@
     "Fine-Tuning Tools",
     "Training Frameworks"
    ],
-   "generated_at": "2027-01-01T17:19:09.577725+00:00"
+   "generated_at": "2027-01-02T16:12:32.875471+00:00"
   },
   {
    "key": "gateway",
@@ -200,7 +200,7 @@
     "Self-Hosted Platforms",
     "Observability Gateways"
    ],
-   "generated_at": "2026-12-31T17:50:54.330548+00:00"
+   "generated_at": "2027-01-01T18:06:58.864002+00:00"
   },
   {
    "key": "agent",
@@ -220,7 +220,7 @@
     "Orchestration",
     "Memory & State"
    ],
-   "generated_at": "2026-12-31T17:57:48.704712+00:00"
+   "generated_at": "2027-01-01T18:18:31.309649+00:00"
   },
   {
    "key": "document",
@@ -249,7 +249,7 @@
    "blurb": "LLM & AI observability — tracing, monitoring & cost analytics, online eval, agent observability, ML-drift.",
    "url": "https://observability.kymatalabs.com",
    "accent": "#ffb02e",
-   "count": 163,
+   "count": 164,
    "top": {
     "name": "langfuse/langfuse",
     "momentum": 86
@@ -260,7 +260,7 @@
     "LLMOps Platforms",
     "Tracing & Spans"
    ],
-   "generated_at": "2026-12-31T18:53:37.772685+00:00"
+   "generated_at": "2027-01-01T18:55:59.142888+00:00"
   },
   {
    "key": "stack",
@@ -273,7 +273,7 @@
    "count": 24,
    "top": {
     "name": "pydantic-ai",
-    "momentum": 96
+    "momentum": 95
    },
    "categories": [
     "Agents",
@@ -281,7 +281,7 @@
     "Vector DB",
     "LLMOps"
    ],
-   "generated_at": "2026-12-31T17:20:59.923955+00:00"
+   "generated_at": "2027-01-01T17:36:27.103958+00:00"
   },
   {
    "key": "model",
@@ -299,10 +299,10 @@
    "categories": [
     "3D",
     "Audio",
-    "Image",
-    "Multimodal"
+    "Embeddings",
+    "Image"
    ],
-   "generated_at": "2026-12-31T17:32:52.145867+00:00"
+   "generated_at": "2027-01-01T17:46:46.828025+00:00"
   },
   {
    "key": "mcp",
@@ -345,7 +345,7 @@
     "Autonomous",
     "Framework"
    ],
-   "generated_at": "2026-12-31T17:31:54.153374+00:00"
+   "generated_at": "2027-01-01T17:45:53.509225+00:00"
   }
  ]
 }
